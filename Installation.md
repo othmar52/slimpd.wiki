@@ -1,6 +1,6 @@
 ## Requirements
 * MPD
-  * access to MPD-databasefile (currently only plaintext-support [#2](../../issues/2))
+  * access to MPD-databasefile (currently only plaintext-support [#2](../issues/2))
 * PHP
 * MySQL
 * Webserver (apache,nginx,...)
