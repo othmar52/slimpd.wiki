@@ -13,9 +13,9 @@
 * create a MySQL database and insert config/database.sql
 * copy config/config_local.sample.ini to config/config_local.ini and check values
 * create 3 directories with write-permissions outside of DocumentRoot
-** slimpd (example document root for slimpd)
-** cache
-** embedded
+    ** slimpd (example document root for slimpd)
+    ** cache
+    ** embedded
 ** peakfiles
 * run 
     php ./cli-update.php
