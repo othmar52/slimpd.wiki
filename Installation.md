@@ -3,6 +3,7 @@
 * PHP
 * MySQL
 * Webserver (apache,nginx,...)
+
 ### Optional
 * lame (for displaying waveforms)
 * sphinx 
