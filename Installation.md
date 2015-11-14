@@ -9,6 +9,7 @@
 
 ### Optional
 * lame (for displaying waveforms)
+* python2.X (for displaying waveforms)
 * sphinx 
 
 # Setup
