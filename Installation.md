@@ -16,12 +16,10 @@
 * create a virtualHost which points to your filesystem
 * create a MySQL database based on `config/database.sql`
 * copy `config/config_local.sample.ini` to `config/config_local.ini` and check values
-* create 3 directories with write-permissions for webserver outside of DocumentRoot
-
-  * slimpd (example document root for slimpd)
-  * cache
-  * embedded
-  * peakfiles
+* make sure those 3 directories has write-permissions for webserver:
+  * `./cache`
+  * `./embedded`
+  * `./peakfiles`
 * run 
     `php ./cli-update.php`
 
