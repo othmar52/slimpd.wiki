@@ -3,8 +3,8 @@
 * PHP
 * MySQL
 * Webserver (apache,nginx,...)
-  * access to MPD-databasefile (currently only plaintext-support [#2](../issues/2))
-  * access to filesystem configured in `mpd.conf:music_directory`
+  * read-access to MPD-databasefile (currently only plaintext-support [#2](../issues/2))
+  * read-access to filesystem configured in `mpd.conf:music_directory`
 
 
 ### Optional
