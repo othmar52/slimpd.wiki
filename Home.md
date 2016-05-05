@@ -1,7 +1,40 @@
 Welcome to the slimpd wiki!
-![albumview](http://gas-werk.org/slimpd/slimpd-albumview2.png)
-![now playing](http://gas-werk.org/slimpd/slimpd-nowplaying.png)
-![genres](http://gas-werk.org/slimpd/slimpd-genres.png)
+# Screenshots of current development status (May 2016)
+MPD current playlist (paginated), MPD player is active (orange spotcolor)
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-mpd-currentplaylist.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-mpd-currentplaylist.png)
+
+Mixed searchresults (albums, tracks, artists, genres, labels) with active local-player (green spotcolor)
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-mixed-searchresults.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-mixed-searchresults.png)
+
+Paginated playlistview (.m3u) 
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-playlistview-1.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-playlistview-1.png)
+
+Playlistview (.m3u) with track-not-found-row (searchbutton instead of playbutton)
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-playlistview-with-track-not-found.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-playlistview-with-track-not-found.png)
+
+Categorized autocomplete-widget with pretty good results on incomplete and/or fuzzy searchterms
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-autocomplete-widget-2.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-autocomplete-widget-2.png)
+
+Paginated labellist
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-labellist.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-labellist.png)
+
+Paginated genrelist with submitted filter
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-genrelist-filtered.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-genrelist-filtered.png)
+
+Artist landingpage of artist-collaboration (every "&" between artist-collaborations is separately linked)
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-artistview.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-artistview.png)
+
+Filebrowser subdirectories
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/filebrowser-subdirectories.png)](http://gas-werk.org/slimpd/2016-05-05/filebrowser-subdirectories.png)
+
+Filebrowser musicfiles
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/filebrowser-musicfiles.png)](http://gas-werk.org/slimpd/2016-05-05/filebrowser-musicfiles.png)
+
+Trackwidget modalbox
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-trackwidget.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-trackwidget.png)
+
+
+
 
 ## resources for development
 * [MPD docs](http://www.musicpd.org/doc/)
