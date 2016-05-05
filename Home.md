@@ -1,7 +1,11 @@
 Welcome to the slimpd wiki!
 # Screenshots of current development status (May 2016)
+
 MPD current playlist (paginated), MPD player is active (orange spotcolor)
-[![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-mpd-currentplaylist.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-mpd-currentplaylist.png)
+
+[![playlistview][1]][2]
+  [1]: http://gas-werk.org/slimpd/2016-05-05/slimpd-mpd-currentplaylist.png-200.png
+  [2]: http://gas-werk.org/slimpd/2016-05-05/slimpd-mixed-searchresults.png
 
 Mixed searchresults (albums, tracks, artists, genres, labels) with active local-player (green spotcolor)
 [![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-mixed-searchresults.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-mixed-searchresults.png)
