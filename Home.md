@@ -6,6 +6,9 @@ MPD current playlist (paginated), MPD player is active (orange spotcolor)
 Mixed searchresults (albums, tracks, artists, genres, labels) with active local-player (green spotcolor)
 [![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-mixed-searchresults.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-mixed-searchresults.png)
 
+active [xwax](http://xwax.org/)-mode (those 3 decks on the bottom)
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/filebrowser-active-xwax-deck)](http://gas-werk.org/slimpd/2016-05-05/filebrowser-active-xwax-deck.png)
+
 Paginated playlistview (.m3u) 
 [![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-playlistview-1.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-playlistview-1.png)
 
@@ -21,7 +24,7 @@ Paginated labellist
 Paginated genrelist with submitted filter
 [![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-genrelist-filtered.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-genrelist-filtered.png)
 
-Artist landingpage of artist-collaboration (every "&" between artist-collaborations is separately linked)
+Artist landingpage of artist-collaboration (every "&" between artist-collaborations is separately linked). Further 
 [![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-artistview.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-artistview.png)
 
 Filebrowser subdirectories
