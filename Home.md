@@ -2,23 +2,13 @@ Welcome to the slimpd wiki!
 # Screenshots of current development status (May 2016)
 
 MPD current playlist (paginated), MPD player is active (orange spotcolor)
-
-[![playlistview][1]][2]
-  [1]: http://gas-werk.org/slimpd/2016-05-05/slimpd-mpd-currentplaylist.png-200.png
-  [2]: http://gas-werk.org/slimpd/2016-05-05/slimpd-mpd-currentplaylist.png
-
+[![mpd-currentplaylist](http://gas-werk.org/slimpd/2016-05-05/slimpd-mpd-currentplaylist.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-mpd-currentplaylist.png)
 
 Mixed searchresults (albums, tracks, artists, genres, labels) with active local-player (green spotcolor)
-
-[![mixed-search-results][3]][4]
-  [3]: http://gas-werk.org/slimpd/2016-05-05/slimpd-mixed-searchresults.png-200.png
-  [4]: http://gas-werk.org/slimpd/2016-05-05/slimpd-mixed-searchresults.png
+[![mixed-search-results](http://gas-werk.org/slimpd/2016-05-05/slimpd-mixed-searchresults.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-mixed-searchresults.png)
 
 Active [xwax](http://xwax.org/)-mode (those 3 decks on the bottom)
-
-[![active-xwax-deck][5]][6]
-  [5]: http://gas-werk.org/slimpd/2016-05-05/filebrowser-active-xwax-deck.png-200.png
-  [6]: http://gas-werk.org/slimpd/2016-05-05/filebrowser-active-xwax-deck.png
+[![active-xwax-deck](http://gas-werk.org/slimpd/2016-05-05/filebrowser-active-xwax-deck.png)](http://gas-werk.org/slimpd/2016-05-05/filebrowser-active-xwax-deck.png)
 
 Paginated playlistview (.m3u) 
 [![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-playlistview-1.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-playlistview-1.png)
