@@ -33,9 +33,17 @@ Filebrowser subdirectories
 Filebrowser musicfiles
 [![playlistview](http://gas-werk.org/slimpd/2016-05-05/filebrowser-musicfiles.png)](http://gas-werk.org/slimpd/2016-05-05/filebrowser-musicfiles.png)
 
+Filebrowser widely compatible with special chars in filesystem
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-filebrowser-specialchars.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-filebrowser-specialchars.png)
+
 Trackwidget modalbox
 [![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-trackwidget.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-trackwidget.png)
 
+Importer extracting remixers and featured artists
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-migrator-extracted_remixer.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-migrator-extracted_remixer.png)
+
+Importer guessing tags from filesystem of mp3s without any tags
+[![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-migrator-no-tags.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-migrator-no-tags.png)
 
 Unfinished album-Editor which fetches metainfos from Discogs-API
 [![playlistview](http://gas-werk.org/slimpd/2016-05-05/slimpd-album-editor.png)](http://gas-werk.org/slimpd/2016-05-05/slimpd-album-editor.png)
