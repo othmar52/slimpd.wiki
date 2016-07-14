@@ -7,10 +7,10 @@
   * read-access to filesystem configured in `mpd.conf:music_directory`
 
 
-### Optional
+### More requirements (will be optional in future)
 * lame (for displaying waveforms)
 * python2.X (for displaying waveforms)
-* sphinx 
+* [sphinx](http://sphinxsearch.com/)
 
 # Setup
 * create a virtualHost which points to your filesystem
@@ -21,5 +21,20 @@
   * `./embedded`
   * `./peakfiles`
 * run 
-    `php ./cli-update.php`
+    `php ./cli-update.php standard`
+
+
+
+NOTE: Sphinx stuff will be optional in future - for now you have to deal with it
+* add sphinx-configuration based on `config/sphinx.example.conf`
+
+
+After importing with cli-update.php you have to update your sphinx-index
+
+the very first time you have to run
+`sudo indexer slimpdmain slimpdsuggest`
+
+For all future updates use
+`sudo ./scripts/sphinx-rotate.sh`
+
 
