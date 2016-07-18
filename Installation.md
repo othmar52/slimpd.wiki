@@ -2,7 +2,8 @@
 * MPD
 * PHP
 * MySQL
-* Webserver (apache,nginx,...)
+* Webserver (apache,nginx,lighttpd,...)
+  * [mod_rewrite module enabled](http://www.slimframework.com/docs/start/web-servers.html)
   * read-access to MPD-databasefile (plaintext or gzip supported)
   * read-access to filesystem configured in `mpd.conf:music_directory`
 
