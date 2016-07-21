@@ -3,10 +3,9 @@
 * PHP
 * MySQL
 * Webserver (apache,nginx,lighttpd,...)
-  * [mod_rewrite module enabled](http://www.slimframework.com/docs/start/web-servers.html)
   * read-access to MPD-databasefile (plaintext or gzip supported)
   * read-access to filesystem configured in `mpd.conf:music_directory`
-
+  * **OPTIONAL** [enable module mod_rewrite](http://www.slimframework.com/docs/start/web-servers.html)
 
 ### More requirements (will be optional in future)
 * lame (for displaying waveforms)
@@ -15,12 +14,15 @@
 
 # Setup
 * create a virtualHost which points to your filesystem
-* create a MySQL database based on `config/database.sql`
+* create a MySQL user and database
 * copy `config/config_local.sample.ini` to `config/config_local.ini` and check values
 * make sure those 3 directories has write-permissions for webserver:
   * `./cache`
   * `./embedded`
   * `./peakfiles`
+* setting up database tables
+  * if mysql user has grant permissions run `php ./cli-update.php update-db-scheme` to create tables
+  * without grant permissions you have to create tables manually based on `config/database.sql`
 * run 
     `php ./cli-update.php standard`
 
