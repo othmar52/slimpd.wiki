@@ -3,7 +3,7 @@ for all retrieved images applies:
 * images will be added to the whole album (directory)
 * filenames currently gets ignored at all
 
-there are 3 separate and combineable options for searching images for those album records
+there are 3 separate and combineable options for adding images to those album records
 
 ***
 
