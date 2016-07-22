@@ -54,7 +54,7 @@ some/directory/My awesome album
 ***
 
 ## `look_parent_directory`
-image files from parent directory will be added to each album
+image files from parent directory will be added to each album. this will only applied if all other activated image-options found no images.
 
     some/directory/My awesome label directory
     ├── My awesome album 1
