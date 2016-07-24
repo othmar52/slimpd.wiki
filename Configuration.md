@@ -3,7 +3,7 @@ for all retrieved images applies:
 * images will be added to the whole album (directory)
 * filenames currently gets ignored at all
 
-there are 3 separate and combineable options for adding images to those album records
+there are 4 separate and combineable options for adding images to those album records
 
 ***
 
@@ -47,6 +47,26 @@ some/directory/My awesome album
 ├── Track 01.flac
 ├── Track 01.flac
 └── Imagefile 1.png
+```
+`1` (default)<br>
+`0` deactivate this feature
+
+***
+
+## `look_silbling_directory`
+image files of silbling directories with specific names (@see: `[images]common_artwork_dir_names`) will be added. adding more `common_artwork_dir_names` in your configuration has to be lowercase and singular.
+```
+some/directory/My awesome album
+├── Covers
+│   ├── front.jpg     *
+│   └── back.jpg      *
+├── Disc 1
+│   ├── Track 101.flac
+│   └── Track 102.flac
+└── Disc 2
+    ├── Track 201.flac
+    └── Track 202.flac
+
 ```
 `1` (default)<br>
 `0` deactivate this feature
