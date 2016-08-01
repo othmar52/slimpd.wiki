@@ -21,10 +21,10 @@
   * `./embedded`
   * `./peakfiles`
 * setting up database tables
-  * if mysql user has grant permissions run `php ./cli-update.php update-db-scheme` to create tables
+  * if mysql user has grant permissions run `php ./slimpd resethard` to create tables
   * without grant permissions you have to create tables manually based on `config/database.sql`
 * run 
-    `php ./cli-update.php standard`
+    `php ./slimpd update`
 
 
 
