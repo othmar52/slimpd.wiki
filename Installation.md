@@ -2,6 +2,7 @@
 * MPD
 * PHP
 * MySQL
+  * MySQL user needs `GRANT PERMISSION`
 * Webserver (apache,nginx,lighttpd,...)
   * read-access to MPD-databasefile (plaintext or gzip supported)
   * read-access to filesystem configured in `mpd.conf:music_directory`
@@ -21,10 +22,7 @@
   * `./embedded`
   * `./peakfiles`
 * setting up database tables
-  * if mysql user has grant permissions run `php ./slimpd resethard` to create tables
-  * without grant permissions you have to create tables manually based on `config/database.sql`
-* run 
-    `php ./slimpd update`
+  * run `php ./slimpd resethard` to create tables and start the import
 
 
 
@@ -32,9 +30,9 @@ NOTE: Sphinx stuff will be optional in future - for now you have to deal with it
 * add sphinx-configuration based on `config/sphinx.example.conf`
 
 
-After importing with cli-update.php you have to update your sphinx-index
+After importing with `./slimpd` script you have to update your sphinx-index
 
-the very first time you have to run
+the very first after setting up the sphinx configuration time you have to run
 `sudo indexer slimpdmain slimpdsuggest`
 
 For all future updates use
