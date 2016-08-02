@@ -1,3 +1,6 @@
+Do not edit the `config/*.ini` files directly but only the gitignored file `config/config_local.ini` to customize your configuration.
+
+
 #[images]
 for all retrieved images applies:
 * images will be added to the whole album (directory)
