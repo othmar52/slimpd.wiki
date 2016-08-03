@@ -32,7 +32,7 @@ NOTE: Sphinx stuff will be optional in future - for now you have to deal with it
 
 After importing with `./slimpd` script you have to update your sphinx-index
 
-the very first after setting up the sphinx configuration time you have to run
+the very first time after setting up the sphinx configuration you have to run
 `sudo indexer slimpdmain slimpdsuggest`
 
 For all future updates use
