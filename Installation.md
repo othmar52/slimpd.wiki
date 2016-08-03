@@ -22,7 +22,7 @@
   * `./embedded`
   * `./peakfiles`
 * setting up database tables
-  * run `php ./slimpd resethard` to create tables and start the import
+  * run `php ./slimpd hard-reset` to create tables and start the import
 
 
 
