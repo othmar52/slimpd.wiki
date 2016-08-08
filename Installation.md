@@ -1,3 +1,7 @@
+> [Wiki](Home) ▸ **Installation**
+
+Welcome to the slimpd wiki!
+
 ###REQUIREMENTS
 * __MPD__ music player daemon
 * __PHP__
