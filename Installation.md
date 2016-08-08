@@ -29,7 +29,7 @@
 
 #####CREATE DATABASE
 * Create tables and begin import, run:  
-  'php /slimpd/slimpd hard-reset'
+  <code>'php /slimpd/slimpd hard-reset'</code>
 * Add sphinx-configuration to:  
   <code>'/etc/sphinx/sphinx.conf'</code> based on <code>'/slimpd/config/sphinx.example.conf'</code>
 * Update sphinx-index
