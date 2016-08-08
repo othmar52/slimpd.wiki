@@ -1,41 +1,41 @@
-## Requirements
-* MPD
-* PHP
-* MySQL
-  * MySQL user needs `GRANT PERMISSION`
-* Webserver (apache,nginx,lighttpd,...)
-  * read-access to MPD-databasefile (plaintext or gzip supported)
-  * read-access to filesystem configured in `mpd.conf:music_directory`
-  * **OPTIONAL** [enable module mod_rewrite](http://www.slimframework.com/docs/start/web-servers.html)
+###REQUIREMENTS
+* __MPD__ music player daemon
+* __PHP__
+* __MySQL__  
+  * user needs:<code>'GRANT PERMISSION'</code>
+* __Webserver__ _(Apache, Nginx, Lighttpd, ...)_
+  * read-access to MPD-database-file _(plain-text or gzip supported)_
+  * read-access to filesystem configured in <code>'mpd.conf:music_directory'</code>
+  * _optional:_ [enable module mod_rewrite](http://www.slimframework.com/docs/start/web-servers.html "Slimframework.com")
+* __Python2.X__
+* __Lame__ _(for displaying waveforms)_
+    * _optional:_ 
+      * __FAAD2__ _(for displaying waveforms for .m4a, .mp4, and, .aac)_
+      * __Flac__ and __Metaflac__(usually included within the Flac package) _(for displaying waveforms for .flac)_
+      * __Mplayer__ _(for displaying waveforms for .wma and .ac3)_
+      * __Vorbis-Tools__ _(for displaying waveforms for .ogg)_
+* __[Sphinx](http://sphinxsearch.com/ "Sphinxsearch.com")__ <sup>1</sup> &crarr;
 
-### More requirements (will be optional in future)
-* lame (for displaying waveforms)
-* python2.X (for displaying waveforms)
-* [sphinx](http://sphinxsearch.com/)
+***
+###SETUP
+* Create a virtual-host which points to your filesystem
+* Create a MySQL user and database
+* Copy <code>'/slimpd/config/config_local.sample.ini'</code> to <code>'/slimpd/config/config_local.ini'</code>   
+  and check values  
+* Make sure that your web-server has write access to these directories:
+  * <code>'/slimpd/cache/'</code>
+  * <code>'/slimpd/embedded/'</code>
+  * <code>'/slimpd/peakfiles/'</code>
 
-# Setup
-* create a virtualHost which points to your filesystem
-* create a MySQL user and database
-* copy `config/config_local.sample.ini` to `config/config_local.ini` and check values
-* make sure those 3 directories has write-permissions for webserver:
-  * `./cache`
-  * `./embedded`
-  * `./peakfiles`
-* setting up database tables
-  * run `php ./slimpd hard-reset` to create tables and start the import
+#####CREATE DATABASE
+* Create tables and begin import, run:  
+  'php /slimpd/slimpd hard-reset'
+* Add sphinx-configuration to:  
+  <code>'/etc/sphinx/sphinx.conf'</code> based on <code>'/slimpd/config/sphinx.example.conf'</code>
+* Update sphinx-index
+  * The first time after setting up sphinx you must run:  
+  <code>'sudo indexer slimpdmain slimpdsuggest'</code>
+  * For all future sphinx updates run:  
+  <code>'sudo /slimpd/scripts/sphinx-rotate.sh'</code>
 
-
-
-NOTE: Sphinx stuff will be optional in future - for now you have to deal with it
-* add sphinx-configuration based on `config/sphinx.example.conf`
-
-
-After importing with `./slimpd` script you have to update your sphinx-index
-
-the very first time after setting up the sphinx configuration you have to run
-`sudo indexer slimpdmain slimpdsuggest`
-
-For all future updates use
-`sudo ./scripts/sphinx-rotate.sh`
-
-
+<sup> 1. Sphinx will be optional in the future</sup>
