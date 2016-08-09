@@ -39,7 +39,7 @@ The last config file to be loaded by sliMpd is <code>'/slimpd/config/config_loca
 2 = "-"
 3 = "&amp;"
 ```
-As you can see, it is possible to add and, or override any of the other <code>.ini</code> files within the <code>'/slimpd/config'</code> directory.  Even if the code is not present within the sample file <code>['/slimpd/config/config_local.sample.ini'](https://github.com/othmar52/slimpd/blob/master/config/config_local.sample.ini "sample config_local.ini")</code>.  However, the __"default"__ configuration should suffice for most situations.  The only nessasary changes will be made within the <code>'/slimpd/config/config_local.ini'</code> file itself.  
+As you can see, it is possible to add and, or override any of the other <code>.ini</code> files within the <code>['/slimpd/config/'](https://github.com/othmar52/slimpd/tree/master/config "config directory")</code> directory.  Even if the code is not present within the sample file <code>['/slimpd/config/config_local.sample.ini'](https://github.com/othmar52/slimpd/blob/master/config/config_local.sample.ini "sample config_local.ini")</code>.  However, the __"default"__ configuration should suffice for most situations.  The only nessasary changes will be made within the <code>'/slimpd/config/config_local.ini'</code> file itself.  
 
 ***
 
