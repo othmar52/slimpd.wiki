@@ -32,8 +32,7 @@ Welcome to the slimpd wiki!
 
 #####CONFIGURE MySQL  
 * Install [MySQL](https://dev.mysql.com/doc/refman/5.5/en/data-directory-initialization.html "MySQL initialization")/[MariaDB](https://mariadb.com/kb/en/mariadb/mariadb-vs-mysql-features/ "MariaDB vs. MySQL features") and initialize the server.  As superuser run _(check your distributions instructions, they may vary)_:
-
-        <code>mysql_install_db --user=mysql --basedir=/usr --datadir=/var/lib/mysql</code>  
+            <code>mysql_install_db --user=mysql --basedir=/usr --datadir=/var/lib/mysql</code>  
     
   * Now the [MySQL](https://dev.mysql.com/doc/refman/5.5/en/data-directory-initialization.html "MySQL initialization") or [MariaDB](https://mariadb.com/kb/en/mariadb/mariadb-vs-mysql-features/ "MariaDB vs. MySQL features") service may be started and/or enabled _(systemctl or init-scripts)_.  As superuser run the following command to secure your installation _(follow the prompts. Remember there is no 'password' connected to the installation at this point)_:   
  
