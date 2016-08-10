@@ -51,10 +51,12 @@ Welcome to the slimpd wiki!
       MariaDB> GRANT ALL PRIVILEGES ON 'slimpddb'.* TO 'slimpduser'@'localhost';
       MariaDB> FLUSH PRIVILEGES;
       MariaDB> quit
-```
-#####CREATE DATABASE
-* Create tables and begin import, run:  
-  <code>'php /slimpd/slimpd hard-reset'</code>
+```  
+* Create database tables and begin the import of your music from your [Mpd-database](https://github.com/killhellokitty/slimpd/wiki/Configuration#mpd):
+
+    <code>php '*/slimpd/slimpd' hard-reset</code>
+
+#####CREATE [SPHINX](http://sphinxsearch.com/ "Sphinxsearch.com") DATABASE
 * Add sphinx-configuration to:  
   <code>'/etc/sphinx/sphinx.conf'</code> based on <code>'/slimpd/config/sphinx.example.conf'</code>
 * Update sphinx-index
@@ -73,7 +75,7 @@ Welcome to the slimpd wiki!
     * <sub><code>WRITE-PERMISSION FOR PEAKFILES-DIRECTORY</code> - Your __webserver-user__ must have _write_ permission to the <code>'/slimpd/peakfiles/'</code> directory.</sub>
   * __Database:__ MySQL-database, make certain it says 'Success' for every subheading. All 'Error' messages under this heading must be fixed!
     * <sub><code>CONNECTION</code> - You must be able to successfully connect to the MySQL-database created for sliMpd at <code>[http://localhost](http://127.0.0.1 "localhost|http://127.0.0.1")</code>, by having the correct _dbusername_, _dbpassword_, and _dbdatabase_ information added to your <code>['/slimpd/config/config_local.ini'](https://github.com/othmar52/slimpd/wiki/Configuration/#database "config_local.ini [database]").</code></sub>
-    * <sub><code>PERMISSIONS OF DATABASE-USER</code> - </sub>
+    * <sub><code>PERMISSIONS OF DATABASE-USER</code> - [MySQL](#configure-mysql) [database](https://github.com/killhellokitty/slimpd/wiki/Configuration#database "config_local.ini database") _user_ has permission to create databases. </sub>
     * <sub><code>SCHEMA</code></sub>
     * <sub><code>DATABASE CONTENT</code></sub>
   * __MPD:__ make certain it says 'Success' for every subheading. All 'Error' messages under this heading must be fixed!
