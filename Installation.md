@@ -76,8 +76,8 @@ Welcome to the slimpd wiki!
   * __Database:__ MySQL-database, make certain it says 'Success' for every subheading. All 'Error' messages under this heading must be fixed!
     * <sub><code>CONNECTION</code> - You must be able to successfully connect to the MySQL-database created for sliMpd at <code>[http://localhost](http://127.0.0.1 "localhost|http://127.0.0.1")</code>, by having the correct _dbusername_, _dbpassword_, and _dbdatabase_ information added to your <code>['/slimpd/config/config_local.ini'](https://github.com/othmar52/slimpd/wiki/Configuration/#database "config_local.ini [database]").</code></sub>
     * <sub><code>PERMISSIONS OF DATABASE-USER</code> - [MySQL](#configure-mysql "configure MySQL") [database](https://github.com/killhellokitty/slimpd/wiki/Configuration#database "config_local.ini database") _user_ has permission to create databases. </sub>
-    * <sub><code>SCHEMA</code></sub>
-    * <sub><code>DATABASE CONTENT</code></sub>
+    * <sub><code>SCHEMA</code> - [MySQL](#configure-mysql "configure MySQL") database tables created correctly via running the <code>php '*/slimpd/[slimpd](https://github.com/othmar52/slimpd/blob/master/slimpd "creat database and import")' hard-reset</code> script.</sub>
+    * <sub><code>DATABASE CONTENT</code> - Confirmation of [Mpd-database](https://github.com/killhellokitty/slimpd/wiki/Configuration#mpd "Mpd database") import into the [MySQL](#configure-mysql "configure MySQL") database.  Listing the number of imported Tracks, Albums, Artists, Genres, and Labels.</sub>
   * __MPD:__ make certain it says 'Success' for every subheading. All 'Error' messages under this heading must be fixed!
     * <sub><code>CONNECTION</code></sub>
     * <sub><code>READ ACCESS TO DATABASE FILE</code></sub>
