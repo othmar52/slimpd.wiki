@@ -1,4 +1,3 @@
-[[[http://i725.photobucket.com/albums/ww260/killhellokitty1/slimpd_zpsb39vlxu7.png|height=210px|width=210px]]](http://i725.photobucket.com/albums/ww260/killhellokitty1)
 
 ===============
 
