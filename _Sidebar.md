@@ -1,5 +1,5 @@
 
-### [[=|1.-Home]] 1. Home
+### [[☰|1.-About]] 1. About
 ---
 0. [[Configuration|1.1.-Configuration]]
   0. [[Overview of config_local.ini|2.1.-Overview of config_local.ini]](https://github.com/othmar52/slimpd/wiki/Configuration/#overview-of-config_localini)
