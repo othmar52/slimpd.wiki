@@ -10,7 +10,8 @@
 0. __[[CONFIGURATION]]__
   * [Overview of config_local.ini](https://github.com/othmar52/slimpd/wiki/Configuration/#overview-of-config_localini)
   * [To begin configuring sliMpd](https://github.com/othmar52/slimpd/wiki/Configuration/#to-begin-configuring-slimpd)
-  * [Default settings list](https://github.com/othmar52/slimpd/wiki/Configuration/#default-settings-list)  
+  * [Default settings list](https://github.com/othmar52/slimpd/wiki/Configuration/#default-settings-list) 
+  * [Visual graphs for images](https://github.com/othmar52/slimpd/wiki/Configuration/#visual-graphs-for-images) 
 0. __HELP__
   * [[MySQL/MariaDB database creation]]
 0. __[[GALLERY]]__
