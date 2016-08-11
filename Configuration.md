@@ -69,7 +69,7 @@ Here is a list of all the settings and the options available as __"default"__ wi
 
 ***
 
-<h4 class="database">[database]</h4>
+<h4 id="database">[[[database]|MySQL-MariaDB-Database-Creation]]</h4>  
 
 | Property | Type | Default Value | Description |
 | -------- | :--: | ------------- | ----------- |
