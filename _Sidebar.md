@@ -1,13 +1,12 @@
 
-===============
-
-* [[HOME]]
-* [[CONFIGURATION]]
-  * [Overview of config_local.ini](https://github.com/othmar52/slimpd/wiki/Configuration/#overview-of-config_localini)
+### [[=|1.-Home]] 1. Home
+---
+0. [[Configuration|1.1.-Configuration]]
+  0. [[Overview of config_local.ini|2.1.-Overview of config_local.ini]](https://github.com/othmar52/slimpd/wiki/Configuration/#overview-of-config_localini)
   * [To begin configuring sliMpd](https://github.com/othmar52/slimpd/wiki/Configuration/#to-begin-configuring-slimpd)
   * [Default settings list](https://github.com/othmar52/slimpd/wiki/Configuration/#default-settings-list)
-* [[GALLERY]]
-* [[INSTALLATION]]
+0. [[Gallery|1.2.-Gallery]]
+0. [[Installation|1.3.-Installation]]
   * [Requirements](https://github.com/othmar52/slimpd/wiki/Installation/#requirements)
   * [Setup](https://github.com/othmar52/slimpd/wiki/Installation/#setup)
   * [Configure MySQL](https://github.com/othmar52/slimpd/wiki/Installation/#configure-mysql)
