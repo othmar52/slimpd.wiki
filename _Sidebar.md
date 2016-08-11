@@ -12,5 +12,5 @@
   * [To begin configuring sliMpd](https://github.com/othmar52/slimpd/wiki/Configuration/#to-begin-configuring-slimpd)
   * [Default settings list](https://github.com/othmar52/slimpd/wiki/Configuration/#default-settings-list)  
 0. __HELP__
-  * [[MYsQL/MariaDB database creation]]
+  * [[MySQL/MariaDB database creation]]
 0. __[[GALLERY]]__
