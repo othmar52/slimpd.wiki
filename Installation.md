@@ -31,7 +31,10 @@ Welcome to the slimpd wiki!
   * <code>'/slimpd/peakfiles/'</code>  
 
 #####CONFIGURE MySQL  
-* In this section [MySQL](https://dev.mysql.com/doc/refman/5.5/en/data-directory-initialization.html "MySQL initialization") and [MariaDB](https://mariadb.com/kb/en/mariadb/mariadb-vs-mysql-compatibility/ "MariaDB vs. MySQL compatibility")
+* [MySQL](https://dev.mysql.com/doc/refman/5.5/en/data-directory-initialization.html "MySQL initialization") and [MariaDB](https://mariadb.com/kb/en/mariadb/mariadb-vs-mysql-compatibility/ "MariaDB vs. MySQL compatibility") are considered interchangeable although MariaDB is recomended.  
+* __Webserver-user__ must have _write_ permission to __[CREATE DATABASE](https://github.com/killhellokitty/slimpd/wiki/Configuration#database "config_local.ini database")__.   
+<sub>For help: [[MYsQL/MariaDB database creation]]</sub>
+
 
 #####CREATE [SPHINX](http://sphinxsearch.com/ "Sphinxsearch.com") DATABASE
 * Add sphinx-configuration to:  
