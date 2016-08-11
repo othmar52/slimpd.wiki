@@ -7,17 +7,17 @@ Welcome to the slimpd wiki!
 * [Overview of config_local.ini](#overview-of-config_localini)
 * [To begin configuring sliMpd](#to-begin-configuring-slimpd)
 * [Default settings list](#default-settings-list)
-  * [config](#config)
-  * [database](#database)
-  * [mpd](#mpd)
-  * [filebrowser-hotlinks](#filebrowser-hotlinks)
-  * [images](#images)
-* [image visual graphs](#image-visual-graphs)
-    * [read_embedded](#read_embedded)
-    * [look_current_directory](#look_current_directory)
-    * [look_cover_directory](#look_cover_directory)
-    * [look_parent_directory](#look_parent_directory)
-    * [look_silbling_directory](#look_silbling_directory)
+  * <sub>[\[config\]](#config)</sub>
+  * <sub>[\[database\]](#database)</sub>
+  * <sub>[\[mpd\]](#mpd)</sub>
+  * <sub>[\[filebrowser-hotlinks\]](#filebrowser-hotlinks)</sub>
+  * <sub>[\[images\]](#images)</sub>
+* [visual graphs for images](#visual-graphs-for-images)
+    * <sub>[read_embedded](#read_embedded)</sub>
+    * <sub>[look_current_directory](#look_current_directory)</sub>
+    * <sub>[look_cover_directory](#look_cover_directory)</sub>
+    * <sub>[look_parent_directory](#look_parent_directory)</sub>
+    * <sub>[look_silbling_directory](#look_silbling_directory)</sub>
 
 
 <h3 id="overview-of-config_localini">Overview of config_local.ini</h3>
@@ -116,7 +116,7 @@ The following are 4 seperate and combineable options for adding images to albums
 
 ***
 
-<h3 id="[image]-visual-graphs">[image] visual graphs</h3>
+<h3 id="visual-graphs-for-images">visual graphs for images</h3>
 
 <h5 id="read_embedded">read_embedded</h5>  
 ```
