@@ -2,50 +2,60 @@
 
 Welcome to the slimpd wiki!
 
-###REQUIREMENTS
-* __MPD__ music player daemon
-* __PHP__
-* __[MySQL](http://dev.mysql.com/doc/refman/5.7/en/tutorial.html "MySQL tutorial")__  
-* __Webserver__ _(Apache, Nginx, Lighttpd, ...)_
-  * read-access to MPD-database-file _(plain-text or gzip supported)_
-  * read-access to filesystem configured in <code>'mpd.conf:music_directory'</code>
-  * _optional:_ [enable module mod_rewrite](http://www.slimframework.com/docs/start/web-servers.html "Slimframework.com")
-* __Python2.X__
-* __Lame__ _(for displaying waveforms)_
-    * _optional:_ 
-      * __FAAD2__ _(for displaying waveforms for .m4a, .mp4, and, .aac)_
-      * __Flac__ and __Metaflac__(usually included within the Flac package) _(for displaying waveforms for .flac)_
-      * __Mplayer__ _(for displaying waveforms for .wma and .ac3)_
-      * __Vorbis-Tools__ _(for displaying waveforms for .ogg)_
-* __[Sphinx](http://sphinxsearch.com/ "Sphinxsearch.com")__ <sup>1</sup> &crarr;
+##DEPENDENCIES  
+* [__MPD__ music player daemon](https://github.com/othmar52/slimpd/wiki/Configuration/#mpd)  
+* [__MySQL/MariaDB__](#configure-mysql)  
+* __PHP__  
+* __Python2.X__  
+* __[Sphinx](http://sphinxsearch.com/ "Sphinxsearch.com")__ <sup>1</sup>&crarr;  
+* __Webserver__ _([Apache, Nginx, Lighttpd](https://help.dreamhost.com/hc/en-us/articles/215945987-Web-server-performance-comparison "Web server performance comparison"), ...)_  
+  * read-access to MPD-database-file _(plain-text or gzip supported)_  
+  * read-access to filesystem configured in <code>'mpd.conf:music_directory'</code>  
+  * _optional:_ [enable module mod_rewrite](http://www.slimframework.com/docs/start/web-servers.html "Slimframework.com")   
+
+<h3 id="supported-audio-formats">Supported audio formats</h3>  
+<blockquote><sup>MP3, M4A, MP4, AAC, FLAC, WMA, AC3, and, OGG</sup></blockquote>   
+* __Lame__ _(for displaying waveforms)_  
+    * <sub>_optional:_</sub>  
+
+      * __FAAD2__ _(for displaying waveforms for .m4a, .mp4, and, .aac)_  
+      * __Flac__ and __Metaflac__(usually included within the Flac package) _(for displaying waveforms for .flac)_  
+      * __Mplayer__ _(for displaying waveforms for .wma and .ac3)_  
+      * __Vorbis-Tools__ _(for displaying waveforms for .ogg)_  
 
 ***
-###SETUP
+##SETUP
 * Create a virtual-host which points to your filesystem
-* Create a MySQL user and database
-* Copy <code>'/slimpd/config/config_local.sample.ini'</code> to <code>'/slimpd/config/config_local.ini'</code>   
-  and check values  
-* Make sure that your web-server has write access to these directories:
-  * <code>'/slimpd/cache/'</code>
-  * <code>'/slimpd/embedded/'</code>
-  * <code>'/slimpd/peakfiles/'</code>  
 
-#####CONFIGURE MySQL  
+<h3 id="configure-mysql">Configure MySQL</h3>   
+<blockquote><sup>For help: [[MYsQL/MariaDB database creation]]</sup></blockquote>     
 * [MySQL](https://dev.mysql.com/doc/refman/5.5/en/data-directory-initialization.html "MySQL initialization") and [MariaDB](https://mariadb.com/kb/en/mariadb/mariadb-vs-mysql-compatibility/ "MariaDB vs. MySQL compatibility") are considered interchangeable although MariaDB is recomended.  
-* __Webserver-user__ must have _write_ permission to __[CREATE DATABASE](https://github.com/killhellokitty/slimpd/wiki/Configuration#database "config_local.ini database")__.   
-<sub>For help: [[MYsQL/MariaDB database creation]]</sub>
+* __Webserver-user__ must have _write_ permission to __[CREATE DATABASE](https://github.com/killhellokitty/slimpd/wiki/Configuration#database "config_local.ini [database]")__.  
 
+###Configure sliMpd  
+<blockquote><sup>For help: [[Configuration]]</sup></blockquote>       
+* Copy <code>\*/slimpd/config/config_local.sample.ini</code> to <code>*/slimpd/config/config_local.ini</code>   
+  and [[check values|Configuration]].  
+* Make sure that your web-server has write access to these directories:
+```bsh
+  */slimpd/cache/
+  */slimpd/embedded/
+  */slimpd/peakfiles/
+```    
 
-#####CREATE [SPHINX](http://sphinxsearch.com/ "Sphinxsearch.com") DATABASE
-* Add sphinx-configuration to:  
-  <code>'/etc/sphinx/sphinx.conf'</code> based on <code>'/slimpd/config/sphinx.example.conf'</code>
-* Update sphinx-index
-  * The first time after setting up sphinx you must run:  
-  <code>'sudo indexer slimpdmain slimpdsuggest'</code>
-  * For all future sphinx updates run:  
-  <code>'sudo /slimpd/scripts/sphinx-rotate.sh'</code>
+###Create [Sphinx](http://sphinxsearch.com/ "Sphinxsearch.com") database
+* Add Sphinx-configuration to: <code>/etc/sphinx/sphinx.conf</code> based on <code>*/slimpd/config/sphinx.example.conf</code>.  
+    <sub>Under most circumstances you can copy <code>*/slimpd/config/sphinx.example.conf</code> to <code>/etc/sphinx/sphinx.conf.</code></sub>
+* Update the Sphinx-index.
+  * The first time after setting up Sphinx you must run:  
 
-#####SYSTEMCHECK
+    <code># indexer slimpdmain slimpdsuggest</code>    
+
+  * For all future Sphinx updates run: 
+ 
+    <code># */slimpd/scripts/sphinx-rotate.sh</code>    
+
+###Systemcheck
 * After completing setup, run <code>systemcheck</code>.  Either type in sliMpd's web-address and at <code>\*/index.php/\*</code>,change it to <code>\*/index.php/systemcheck</code>, or simply press the 'Gear Icon' on the sliMpd web-page. 
 * Scroll down the page and check for 'Success' or 'Error' messages.  This is how to debug your installation.
   * __Filesystem:__ make certain it says 'Success' for every subheading. All 'Error' messages under this heading must be fixed!  
