@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Home**
+
 Welcome to the slimpd wiki!
 
 ## resources for development
