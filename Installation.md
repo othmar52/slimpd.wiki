@@ -49,7 +49,7 @@ Welcome to the slimpd wiki!
     <code>$ php '*/slimpd/slimpd' hard-reset</code>
 
 ###Create [Sphinx](http://sphinxsearch.com/ "Sphinxsearch.com") database
-* Add Sphinx-configuration to: <code>/etc/sphinx/sphinx.conf</code> based on <code>*/slimpd/config/sphinx.example.conf</code>.  
+* Add Sphinx-configuration to: <code>/etc/sphinx/sphinx.conf</code> based on <code>\*/slimpd/config/sphinx.example.conf</code>.  
     <sub>Under most circumstances you can copy <code>*/slimpd/config/sphinx.example.conf</code> to <code>/etc/sphinx/sphinx.conf.</code></sub>
 * Update the Sphinx-index.
   * The first time after setting up Sphinx you must run:  
