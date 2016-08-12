@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **MySQL/MariaDB Database Creation**
+> [Wiki](About) ▸ **MySQL/MariaDB Database Creation**
 
 Welcome to the slimpd wiki!
 
