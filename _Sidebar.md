@@ -1,5 +1,5 @@
-
-### [[☰|home]] HOME
+### [[☰|https://github.com/othmar52/slimpd/blob/master/README.md]] README
+### [[☰|about]] ABOUT
 ---
 0. __[[INSTALLATION]]__
   * [Dependencies](https://github.com/othmar52/slimpd/wiki/Installation/#requirements)
