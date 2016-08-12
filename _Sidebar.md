@@ -2,9 +2,11 @@
 ### [[☰|home]] HOME
 ---
 0. __[[INSTALLATION]]__
-  * [Requirements](https://github.com/othmar52/slimpd/wiki/Installation/#requirements)
+  * [Dependencies](https://github.com/othmar52/slimpd/wiki/Installation/#requirements)
   * [Setup](https://github.com/othmar52/slimpd/wiki/Installation/#setup)
   * [Configure MySQL](https://github.com/othmar52/slimpd/wiki/Installation/#configure-mysql)
+  * [Configure sliMpd](https://github.com/othmar52/slimpd/wiki/Installation/#configure-slimpd)
+  * [Import music library](https://github.com/othmar52/slimpd/wiki/Installation/#import-music-library)
   * [Create Sphinx database](https://github.com/othmar52/slimpd/wiki/Installation/#create-sphinx-database)
   * [Systemcheck](https://github.com/othmar52/slimpd/wiki/Installation/#systemcheck)  
 0. __[[CONFIGURATION]]__
