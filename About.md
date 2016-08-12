@@ -1,4 +1,4 @@
-> [Wiki](ABOUT) ▸ **ABOUT**
+> [Wiki](About) ▸ **About**
 
 Welcome to the slimpd wiki!
 
