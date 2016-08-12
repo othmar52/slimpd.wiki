@@ -41,7 +41,12 @@ Welcome to the slimpd wiki!
   */slimpd/cache/
   */slimpd/embedded/
   */slimpd/peakfiles/
-```    
+```   
+
+###Import music library 
+* This will create your [MySQL database](https://github.com/killhellokitty/slimpd/wiki/Configuration#database "config_local.ini [database]") tables and begin the import of your music from your [Mpd-database](https://github.com/killhellokitty/slimpd/wiki/Configuration#mpd):
+
+    <code>$ php '*/slimpd/slimpd' hard-reset</code>
 
 ###Create [Sphinx](http://sphinxsearch.com/ "Sphinxsearch.com") database
 * Add Sphinx-configuration to: <code>/etc/sphinx/sphinx.conf</code> based on <code>*/slimpd/config/sphinx.example.conf</code>.  
