@@ -1,18 +1,8 @@
+<link rel=”stylesheet” id=”font-awesome-css” href=”//netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css” type=”text/css” media=”screen”>
+
 > [Wiki](Home) ▸ **Installation**
 
-$(document).ready(function(e) {
-var a = 400,
-t = 1200,
-l = 700,
-s = e(“.scrool-top”);
-e(window).scroll(function() {
-e(this).scrollTop() > a ? s.addClass(“scrool-is-visible”) : s.removeClass(“scrool-is-visible scrool-fade-out”), e(this).scrollTop() > t && s.addClass(“scrool-fade-out”)
-}), s.on(“click”, function(a) {
-a.preventDefault(), e(“body,html”).animate({
-scrollTop: 0
-}, l)
-})
-})
+<script src=”//ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js”></script>
 
 
 Welcome to the slimpd wiki!
@@ -116,6 +106,49 @@ Welcome to the slimpd wiki!
     * <sub><code>check connection</code> Unimplemented</sub>
 
 
+<a href=”#” class=”back-to-top” style=”display: inline;”>
+ 
+<i class=”fa fa-arrow-circle-up”></i>
+ 
+</a>
+
+<script>
+ 
+jQuery(document).ready(function() {
+ 
+var offset = 250;
+ 
+var duration = 300;
+ 
+jQuery(window).scroll(function() {
+ 
+if (jQuery(this).scrollTop() > offset) {
+ 
+jQuery(‘.back-to-top’).fadeIn(duration);
+ 
+} else {
+ 
+jQuery(‘.back-to-top’).fadeOut(duration);
+ 
+}
+ 
+});
+ 
+&nbsp;
+ 
+jQuery(‘.back-to-top’).click(function(event) {
+ 
+event.preventDefault();
+ 
+jQuery(‘html, body’).animate({scrollTop: 0}, duration);
+ 
+return false;
+ 
+})
+ 
+});
+ 
+</script>
 
 
 <sup> 1. Sphinx will be optional in the future</sup>
