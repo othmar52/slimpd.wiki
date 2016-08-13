@@ -179,4 +179,4 @@ The following are 4 seperate and combineable options for adding images to albums
 ```
 ***
 
-<a href="#top">Return to top</a>
+<p align="right"><a href="#top"><strong>Return To Top</strong></a></p>
