@@ -1,9 +1,5 @@
-<head>
-<link rel=”stylesheet” id=”font-awesome-css” href=”//netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css” type=”text/css” media=”screen”>
-</head>
 > [Wiki](Home) ▸ **Installation**
 
-<body>
 Welcome to the slimpd wiki!
 
 ##DEPENDENCIES  
@@ -104,48 +100,6 @@ Welcome to the slimpd wiki!
   * __Xwax:__ Currently unimpliimented.
     * <sub><code>check connection</code> Unimplemented</sub>
 
+<a href="#top">Return to top</a>
 
-<a class=”back-to-top” style=”display: inline;” href=”#”>Back to Top</a>
-
-
-<script>
- 
-jQuery(document).ready(function() {
- 
-var offset = 250;
- 
-var duration = 300;
- 
-jQuery(window).scroll(function() {
- 
-if (jQuery(this).scrollTop() > offset) {
- 
-jQuery(‘.back-to-top’).fadeIn(duration);
- 
-} else {
- 
-jQuery(‘.back-to-top’).fadeOut(duration);
- 
-}
- 
-});
- 
-&nbsp;
- 
-jQuery(‘.back-to-top’).click(function(event) {
- 
-event.preventDefault();
- 
-jQuery(‘html, body’).animate({scrollTop: 0}, duration);
- 
-return false;
- 
-})
- 
-});
- 
-</script>
-
-<script src=”//ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js”></script>
 <sup> 1. Sphinx will be optional in the future</sup>
-</body>
