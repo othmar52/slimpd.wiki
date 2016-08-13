@@ -62,5 +62,4 @@ Welcome to the slimpd wiki!
 </table>
 
 ***
-
-<a href="#top">Return to top</a>
+<p align="right"><a href="#top"><strong>Return To Top</strong></a></p>
