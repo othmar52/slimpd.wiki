@@ -1,10 +1,9 @@
+<head>
 <link rel=”stylesheet” id=”font-awesome-css” href=”//netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css” type=”text/css” media=”screen”>
-
+</head>
 > [Wiki](Home) ▸ **Installation**
 
-<script src=”//ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js”></script>
-
-
+<body>
 Welcome to the slimpd wiki!
 
 ##DEPENDENCIES  
@@ -150,5 +149,6 @@ return false;
  
 </script>
 
-
+<script src=”//ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js”></script>
 <sup> 1. Sphinx will be optional in the future</sup>
+</body>
