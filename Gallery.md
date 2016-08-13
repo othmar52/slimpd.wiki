@@ -1,4 +1,4 @@
-> [Wiki](About) ▸ **Gallery**
+> [Wiki](Home) ▸ **Gallery**
 
 Welcome to the slimpd wiki!
 
