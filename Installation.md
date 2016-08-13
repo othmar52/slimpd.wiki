@@ -105,11 +105,8 @@ Welcome to the slimpd wiki!
     * <sub><code>check connection</code> Unimplemented</sub>
 
 
-<a href=”#” class=”back-to-top” style=”display: inline;”>
- 
-<i class=”fa fa-arrow-circle-up”></i>
- 
-</a>
+<a class=”back-to-top” style=”display: inline;” href=”#”>Back to Top</a>
+
 
 <script>
  
