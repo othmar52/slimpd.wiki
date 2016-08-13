@@ -28,3 +28,5 @@ Welcome to the slimpd wiki!
 * Create database tables and begin the import of your music from your [Mpd-database](https://github.com/killhellokitty/slimpd/wiki/Configuration#mpd):
 
     <code>$ php '*/slimpd/slimpd' hard-reset</code>
+***
+<p align="right"><a href="#top"><strong>Return To Top</strong></a></p>
