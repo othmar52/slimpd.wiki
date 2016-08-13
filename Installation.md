@@ -1,4 +1,5 @@
 > [Wiki](Home) ▸ **Installation**
+
 $(document).ready(function(e) {
 var a = 400,
 t = 1200,
