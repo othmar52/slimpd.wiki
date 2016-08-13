@@ -1,5 +1,13 @@
 > [Wiki](Home) ▸ **Installation**
+<pre>
+&lt;script src=&quot;https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;jquery.backtotoplink.min.js&quot;&gt;&lt;/script&gt;
+</pre>
 
+<p>To run the script simple, run the following function.</p>
+<pre>
+$.backToTopLink();
+</pre>
 Welcome to the slimpd wiki!
 
 ##DEPENDENCIES  
