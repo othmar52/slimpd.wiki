@@ -1,4 +1,4 @@
-> [Wiki](About) ▸ **Installation**
+> [Wiki](Home) ▸ **Installation**
 
 Welcome to the slimpd wiki!
 
