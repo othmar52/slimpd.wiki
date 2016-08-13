@@ -100,6 +100,6 @@ Welcome to the slimpd wiki!
   * __Xwax:__ Currently unimpliimented.
     * <sub><code>check connection</code> Unimplemented</sub>
 
-<a href="#top">Return to top</a>
+<p align="right"><a href="#top"><strong>Return To Top</strong></a></p>
 
 <sup> 1. Sphinx will be optional in the future</sup>
