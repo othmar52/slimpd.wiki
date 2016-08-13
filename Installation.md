@@ -1,11 +1,19 @@
 > [Wiki](Home) ▸ **Installation**
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script>
-<script src="jquery.backtotoplink.min.js"></script>
+$(document).ready(function(e) {
+var a = 400,
+t = 1200,
+l = 700,
+s = e(“.scrool-top”);
+e(window).scroll(function() {
+e(this).scrollTop() > a ? s.addClass(“scrool-is-visible”) : s.removeClass(“scrool-is-visible scrool-fade-out”), e(this).scrollTop() > t && s.addClass(“scrool-fade-out”)
+}), s.on(“click”, function(a) {
+a.preventDefault(), e(“body,html”).animate({
+scrollTop: 0
+}, l)
+})
+})
 
-<p>To run the script simple, run the following function.</p>
-<script
-$.backToTopLink();
-</script>
+
 Welcome to the slimpd wiki!
 
 ##DEPENDENCIES  
