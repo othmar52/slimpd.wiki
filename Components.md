@@ -51,14 +51,14 @@ SliMpd is __[AGPLv3](https://www.gnu.org/licenses/agpl.txt)__ licensed software,
     Copyright 2014 <a href="http://www.adamjahn.com">Adam Jahn</a><br/>   
     <a href="https://github.com/ajjahn/puppet-mpd">https://github.com/ajjahn/puppet-mpd</a><br/>    
     <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
-<a name="bookblock"></a><li><strong>BookBlock</strong>    
-    Copyright 2016 [Codrops](http://www.codrops.com)    
-    https://github.com/codrops/BookBlock    
-    [Codrops License](http://tympanus.net/codrops/licensing/)</li>  
-<a name="backbone"></a><li><strong>backbone</strong> 
-    Copyright 2010-2015 [Jeremy Ashkenas](http://ashkenas.com), [DocumentCloud](https://www.documentcloud.org)  
-    https://github.com/jashkenas/backbone  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
+<a name="bookblock"></a><li><strong>BookBlock</strong><br>    
+    Copyright 2016 <a href="http://www.codrops.com">Codrops</a><br/>    
+    <a href="https://github.com/codrops/BookBlock">https://github.com/codrops/BookBlock</a><br/>    
+    <a href="http://tympanus.net/codrops/licensing/">Codrops License</a></li>  
+<a name="backbone"></a><li><strong>backbone</strong><br> 
+    Copyright 2010-2015 <a href="http://ashkenas.com">Jeremy Ashkenas</a>, <a href="https://www.documentcloud.org">DocumentCloud</a><br/>  
+    <a href="https://github.com/jashkenas/backbone">https://github.com/jashkenas/backbone</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
 <a name="fontawesome"></a><li><strong>Font-Awesome</strong>   
     Copyright [Font Awesome by Dave Gandy](http://fontawesome.io), [Fort Awesome](admin@fortawesome.com)  
     https://github.com/FortAwesome/Font-Awesome
