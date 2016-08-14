@@ -18,4 +18,4 @@
   * [[MySQL/MariaDB database creation]]
 0. __[[GALLERY]]__
 0. __[[COMPONENTS]]__
-0. __[3rd PARTY LICENSE](https://github.com/othmar52/slimpd/blob/master/LICENSE-3RD-PARTY.md/#3rd-party-licenses)__
+0. __[3rd PARTY LICENSES](https://github.com/othmar52/slimpd/blob/master/LICENSE-3RD-PARTY.md/#3rd-party-licenses)__
