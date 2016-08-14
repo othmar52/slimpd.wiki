@@ -5,7 +5,7 @@ Welcome to the slimpd wiki!
 ##COMPONENTS
 
 * [puppet-mpd](#puppet-mpd)
-* [To begin configuring sliMpd](#to-begin-configuring-slimpd)
+* [BookBlock](#bookblock)
 * [Default settings list](#default-settings-list)
 
 ***
@@ -15,10 +15,10 @@ SliMpd is __[AGPLv3](https://www.gnu.org/licenses/agpl.txt)__ licensed software,
     Copyright 2014 [Adam Jahn](http://www.adamjahn.com)  
     https://github.com/ajjahn/puppet-mpd  
     [MIT License](https://opensource.org/licenses/MIT)</li>  
-* __BookBlock__  
+<a name="bookblock"></a><li><strong>BookBlock</strong>  
     Copyright 2016 [Codrops](http://www.codrops.com)  
     https://github.com/codrops/BookBlock  
-    [Codrops License](http://tympanus.net/codrops/licensing/)  
+    [Codrops License](http://tympanus.net/codrops/licensing/)</li>  
 * __backbone__  
     Copyright 2010-2015 [Jeremy Ashkenas](http://ashkenas.com), [DocumentCloud](https://www.documentcloud.org)  
     https://github.com/jashkenas/backbone  
