@@ -59,20 +59,20 @@ SliMpd is __[AGPLv3](https://www.gnu.org/licenses/agpl.txt)__ licensed software,
     Copyright 2010-2015 <a href="http://ashkenas.com">Jeremy Ashkenas</a>, <a href="https://www.documentcloud.org">DocumentCloud</a><br/>  
     <a href="https://github.com/jashkenas/backbone">https://github.com/jashkenas/backbone</a><br/>  
     <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
-<a name="fontawesome"></a><li><strong>Font-Awesome</strong>   
-    Copyright [Font Awesome by Dave Gandy](http://fontawesome.io), [Fort Awesome](admin@fortawesome.com)  
-    https://github.com/FortAwesome/Font-Awesome
-    [SIL OFL 1.1](http://scripts.sil.org/OFL)    
-    [MIT License](https://opensource.org/licenses/MIT)  
-    [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/)</li>  
-<a name="greensockjs"></a><li><strong>GreenSock-Js</strong>   
-    Copyright 2013-2014 [GreenSock-Js](http://www.greensock.com/gsap-js/)  
-    http://www.greensock.com/gsap-js/  
-    [Standard "No Charge" GreenSock License](http://greensock.com/standard-license)</li>
-<a name="jquery"></a><li><strong>JQuery 2.x</strong>  
-    Copyright [JQuery](https://jquery.com)  
-     https://jquery.com
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
+<a name="fontawesome"></a><li><strong>Font-Awesome</strong><br>   
+    Copyright <a href="http://fontawesome.io">Font Awesome by Dave Gandy</a><br/>  
+    <a href="https://github.com/FortAwesome/Font-Awesome">https://github.com/FortAwesome/Font-Awesome</a><br/>
+    <a href="http://scripts.sil.org/OFL">SIL OFL 1.1</a><br/>    
+    <a href="https://opensource.org/licenses/MIT">MIT License</a><br/>  
+    <a href="http://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>  
+<a name="greensockjs"></a><li><strong>GreenSock-Js</strong><br>   
+    Copyright 2013-2014 <a href="http://www.greensock.com/gsap-js/">GreenSock-Js]</a><br/>  
+    <a href="http://www.greensock.com/gsap-js/">http://www.greensock.com/gsap-js/</a><br/>  
+    <a href="http://greensock.com/standard-license">Standard "No Charge" GreenSock License</a></li>
+<a name="jquery"></a><li><strong>JQuery 2.x</strong><br>  
+    Copyright <a href="https://jquery.com">JQuery</a><br/>  
+    <a href="https://jquery.com">https://jquery.com</a><br/>
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
 <a name="jquerycookie"></a><li><strong>jquery-cookie</strong>  
     Copyright 2014 [Klaus Hartl],[Jonathan Plugaru](https://github.com/Gta-Cool/jquery-cookie)  
     https://github.com/Gta-Cool/jquery-cookie  
