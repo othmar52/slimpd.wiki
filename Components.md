@@ -194,7 +194,7 @@ SliMpd is __[AGPLv3](https://www.gnu.org/licenses/agpl.txt)__ licensed software,
     <a href="http://getbootstrap.com">http://getbootstrap.com</a><br/>  
     <a href="https://opensource.org/licenses/MIT">MIT License</a></li>   
 <a name="twig"></a><li><strong>Twig / Twig</strong><br>  
-    Copyright 2009-2016 Twig Team  
+    Copyright 2009-2016 Twig Team<br/>  
     <a href="http://twig.sensiolabs.org/">http://twig.sensiolabs.org/</a><br/>  
     <a href="http://spdx.org/licenses/BSD-3-Clause">BSD 3-clause</a></li>  
 <a name="webfont"></a><li><strong>webfontkit/open-sans</strong><br>  
