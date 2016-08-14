@@ -99,7 +99,7 @@ SliMpd is __[AGPLv3](https://www.gnu.org/licenses/agpl.txt)__ licensed software,
     <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
 <a name="guzzleservices"></a><li><strong>Guzzle Guzzle-Services</strong><br>  
     Copyright 2014 <a href="https://github.com/mtdowling">Michael Dowling</a><br/>  
-    <a href=<https://github.com/guzzle/guzzle-services">https://github.com/guzzle/guzzle-services</a><br/>  
+    <a href="https://github.com/guzzle/guzzle-services">https://github.com/guzzle/guzzle-services</a><br/>  
     <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
 <a name="guzzleoathsubscriber"></a><li><strong>Guzzle / Guzzle Oath-Subscriber</strong><br>  
     Copyright 2014 <a href="https://github.com/mtdowling">Michael Dowling</a><br/>  
