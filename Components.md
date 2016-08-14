@@ -73,133 +73,133 @@ SliMpd is __[AGPLv3](https://www.gnu.org/licenses/agpl.txt)__ licensed software,
     Copyright <a href="https://jquery.com">JQuery</a><br/>  
     <a href="https://jquery.com">https://jquery.com</a><br/>
     <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
-<a name="jquerycookie"></a><li><strong>jquery-cookie</strong>  
-    Copyright 2014 [Klaus Hartl],[Jonathan Plugaru](https://github.com/Gta-Cool/jquery-cookie)  
-    https://github.com/Gta-Cool/jquery-cookie  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="jqueryui"></a><li><strong>jQuery UI</strong>
-    Copyright 2013-2016 [JQuery](https://jquery.com)  
-    https://jquery.com  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="underscore"></a><li><strong>underscore</strong>  
-    Copyright 2009-2016 [Jeremy Ashkenas](http://ashkenas.com), [DocumentCloud](https://www.documentcloud.org),  and [Investigative Reporters & Editors](http://nytimes.com)  
-    https://github.com/jashkenas/underscore  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="composer"></a><li><strong>composer</strong>   
-    Copyright 2016 Nils [Adermann, Jordi Boggiano](https://github.com/composer/composer)  
-    https://getcomposer.org/  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="guzzlecommands"></a><li><strong>Guzzle / Guzzle Commands</strong>  
-    Copyright 2015 [Michael Dowling](https://github.com/mtdowling)
-    https://github.com/guzzle/command  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="guzzle"></a><li><strong>Guzzle / Guzzle</strong>  
-    Copyright 2011-1015 [Michael Dowling](https://github.com/mtdowling)  
-    https://github.com/guzzle/guzzle  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="guzzleservices"></a><li><strong>Guzzle Guzzle-Services</strong>  
-    Copyright 2014 [Michael Dowling](https://github.com/mtdowling)  
-    https://github.com/guzzle/guzzle-services  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="guzzleoathsubscriber"></a><li><strong>Guzzle / Guzzle Oath-Subscriber</strong>  
-    Copyright 2014 [Michael Dowling](https://github.com/mtdowling)  
-    https://github.com/guzzle/oauth-subscriber  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="guzzleringphp"></a><li><strong>Guzzle / Guzzle RingPHP</strong>  
-    Copyright 2014 [Michael Dowling](https://github.com/mtdowling)  
-    https://github.com/guzzle/RingPHP  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="guzzlestreams"></a><li><strong>Guzzle / Guzzle Streams</strong>  
-    Copyright 2014 [Michael Dowling](https://github.com/mtdowling)  
-    https://github.com/guzzle/streams  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="happywormjplayer"></a><li><strong>Happyworm jplayer</strong>  
-    Copyright 2009-2013 [Happyworm Ltd](http://happyworm.com)  
-    http://jplayer.org  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="bootstraplightbox"></a><li><strong>bootstrap-lightbox</strong>  
-    Copyright 2014 [hendrismit](http://ashleydw.github.io/lightbox "Based on lightbox")  
-    https://github.com/hendrismit/bootstrap-lightbox  
-    [GPLv2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)</li>  
-<a name="getid3"></a><li><strong>getID3</strong>  
-    Copyright 2014-2016 [James Heinrich](http://www.silisoftware.com/)  
-    http://www.getid3.org/   
-    [GPLv2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)</li>  
-<a name="phpthumb"></a><li><strong>phpThumb</strong>  
-    Copyright 2014-2016 [James Heinrich](http://www.silisoftware.com/)  
-    https://github.com/JamesHeinrich/phpThumb  
-    [GPLv2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)</li>  
-<a name="phppaginator"></a><li><strong>PHP Paginator</strong>  
-    Copyright 2014-2015 [Jason Grimes](http://jasongrimes.org)  
-    https://github.com/jasongrimes/php-paginator  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="jqueryhotkeys"></a><li><strong>jquery.hotkeys</strong>  
-    Copyright ? [John Resig](http://ejohn.org/)  
-    https://github.com/jeresig/jquery.hotkeys  
+<a name="jquerycookie"></a><li><strong>jquery-cookie</strong><br>  
+    Copyright 2014 <a href="https://github.com/Gta-Cool/jquery-cookie">Klaus Hartl, Jonathan Plugaru</a><br/>  
+    <a href="https://github.com/Gta-Cool/jquery-cookie">https://github.com/Gta-Cool/jquery-cookie</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="jqueryui"></a><li><strong>jQuery UI</strong><br>
+    Copyright 2013-2016 <a href="https://jquery.com">JQuery</a><br/>  
+    <a href="https://jquery.com">https://jquery.com</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="underscore"></a><li><strong>underscore</strong><br>  
+    Copyright 2009-2016 <a href="http://ashkenas.com">Jeremy Ashkenas, </a><a href="https://www.documentcloud.org">DocumentCloud,</a> and<a href="http://nytimes.com">Investigative Reporters & Editors</a><br/>  
+    <a href="https://github.com/jashkenas/underscore"> https://github.com/jashkenas/underscore</a><br/> 
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="composer"></a><li><strong>composer</strong><br>   
+    Copyright 2016 Nils <a href="https://github.com/composer/composer">Adermann, Jordi Boggiano</a><br/>  
+    <a href="https://getcomposer.org/">https://getcomposer.org/</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="guzzlecommands"></a><li><strong>Guzzle / Guzzle Commands</strong><br>  
+    Copyright 2015 <a href="https://github.com/mtdowling">Michael Dowling</a><br/>
+    <a href="https://github.com/guzzle/command">https://github.com/guzzle/command</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="guzzle"></a><li><strong>Guzzle / Guzzle</strong><br>  
+    Copyright 2011-1015 <a href="https://github.com/mtdowling">Michael Dowling</a><br/>  
+    <a href="https://github.com/guzzle/guzzle">https://github.com/guzzle/guzzle</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="guzzleservices"></a><li><strong>Guzzle Guzzle-Services</strong><br>  
+    Copyright 2014 <a href="https://github.com/mtdowling">Michael Dowling</a><br/>  
+    <a href=<https://github.com/guzzle/guzzle-services">https://github.com/guzzle/guzzle-services</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="guzzleoathsubscriber"></a><li><strong>Guzzle / Guzzle Oath-Subscriber</strong><br>  
+    Copyright 2014 <a href="https://github.com/mtdowling">Michael Dowling</a><br/>  
+    <a href="https://github.com/guzzle/oauth-subscriber">https://github.com/guzzle/oauth-subscriber</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="guzzleringphp"></a><li><strong>Guzzle / Guzzle RingPHP</strong><br>  
+    Copyright 2014 <a href="https://github.com/mtdowling">Michael Dowling</a><br/>  
+    <a href="https://github.com/guzzle/RingPHP">https://github.com/guzzle/RingPHP</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="guzzlestreams"></a><li><strong>Guzzle / Guzzle Streams</strong><br>  
+    Copyright 2014 <a href="https://github.com/mtdowling">Michael Dowling</a><br/>  
+    <a href="https://github.com/guzzle/streams">https://github.com/guzzle/streams</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="happywormjplayer"></a><li><strong>Happyworm jplayer</strong><br>  
+    Copyright 2009-2013 <a href="http://happyworm.com">Happyworm Ltd</a><br/>  
+    <a href="http://jplayer.org">http://jplayer.org</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="bootstraplightbox"></a><li><strong>bootstrap-lightbox</strong></br>  
+    Copyright 2014 <a href="http://ashleydw.github.io/lightbox "Based on lightbox">hendrismit</a><br/> 
+    <a href="https://github.com/hendrismit/bootstrap-lightbox">https://github.com/hendrismit/bootstrap-lightbox</a><br/>  
+    <a href="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html">GPLv2</a></li>  
+<a name="getid3"></a><li><strong>getID3</strong><br>  
+    Copyright 2014-2016 <a href="http://www.silisoftware.com/">James Heinrich</a><br/>  
+    <a href="http://www.getid3.org/">http://www.getid3.org/</a><br/>   
+    <a href="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html">GPLv2</a></li>   
+<a name="phpthumb"></a><li><strong>phpThumb</strong><br>  
+    Copyright 2014-2016 <a href="http://www.silisoftware.com/">James Heinrich</a><br/>  
+    <a href="https://github.com/JamesHeinrich/phpThumb">https://github.com/JamesHeinrich/phpThumb</a><br/>  
+    <a href="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html">GPLv2</a></li>  
+<a name="phppaginator"></a><li><strong>PHP Paginator</strong><br>  
+    Copyright 2014-2015 <a href="http://jasongrimes.org">Jason Grimes</a><br/>  
+    <a href="https://github.com/jasongrimes/php-paginator">https://github.com/jasongrimes/php-paginator</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="jqueryhotkeys"></a><li><strong>jquery.hotkeys</strong><br>  
+    Copyright ? <a href="http://ejohn.org/">John Resig</a><br/>  
+    <a href="https://github.com/jeresig/jquery.hotkeys">https://github.com/jeresig/jquery.hotkeys</a><br/>  
     License - None</li>  
-<a name="jqueryajaxretry"></a><li><strong>jquery-ajax-retry</strong>  
-    Copyright 2012 [John K. Paul](https://github.com/johnkpaul)  
-    https://github.com/johnkpaul/jquery-ajax-retry  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="assetic"></a><li><strong>Assetic</strong>  
-    Copyright 2012-2015 [Kris Wallsmith](http://kriswallsmith.net)  
-    https://github.com/kriswallsmith/assetic  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="phpoauthlib"></a><li><strong>PHPoAuthLib</strong>  
-    Copyright 2013 [David Desberg](https://daviddesberg.com)  
-    https://github.com/Lusitanian/PHPoAuthLib  
-    [MIT License](https://opensource.org/licenses/MIT)</li>   
-<a name="mmp"></a><li><strong>MMP</strong>  
-    Copyright 2016 [Maxim Antonov](http://www.antonoff.info/)  
-    https://github.com/idler/MMP  
-    [GPLv3](https://www.gnu.org/licenses/gpl-3.0.txt)</li>  
-<a name="bootstrapnotify"></a><li><strong>Bootstrap-notify</strong>  
-    Copyright 2015 [Robert McIntosh](http://www.remabledesigns.com)  
-    http://bootstrap-notify.remabledesigns.com/  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="sphinxsearchphpapi"></a><li><strong>SphinxSearch PHP API</strong>  
-    Copyright 2012-2013 [Romain Neutron](https://twitter.com/romainneutron)  
-    https://github.com/romainneutron/Sphinx-Search-API-PHP-Client  
-    [GPLv2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)</li>  
-<a name="xwax"></a><li><strong>xwax-1.5-osc</strong>  
-    Copyright 2012-2014 [Mark Hills](mark@pogo.org.uk), [Olivier Gauthier](https://github.com/oligau), othmar52(https://github.com/othmar52) 
-    https://github.com/oligau/xwax-1.5-osc  
-    [GPLv2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)</li>  
-<a name="cleanrename"></a><li><strong>clean-rename</strong>  
-    Copyright 2016 othmar52(https://github.com/othmar52)  
-    https://github.com/othmar52/clean-rename  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="reactphp"></a><li><strong>ReactPHP/Promise</strong>  
-    Copyright 2012-2016 [Jan Sorgalla](http://sorgalla.com)  
-    https://github.com/reactphp/promise  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="phpdiscogsapi"></a><li><strong>php-discogs-api</strong>  
-    Copyright 2010-2014 [Richard van den Brand](https://inflame.io)  
-    https://github.com/ricbra/php-discogs-api  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="nprogress"></a><li><strong>nprogress</strong>  
-    Copyright 2013-2014 [Rico Sta. Cruz](http://ricostacruz.com)  
-    http://ricostacruz.com/nprogress  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="slim"></a><li><strong>Slim</strong>  
-    Copyright 2012 [Josh Lockhart](http://joshlockhart.com), [Rob Allen](http://akrabat.com)  
-    http://www.slimframework.com  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="slimviews"></a><li><strong>Slim-Views</strong>  
-    Copyright 2013-2014 [Josh Lockhart](http://joshlockhart.com), [Andrew Smith](http://silentworks.co.uk/)  
-    https://github.com/slimphp/Slim-Views  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="bootstrap"></a><li><strong>bootstrap</strong>  
-    Copyright 2011-2016 [Twitter, Inc.](https://twitter.com/)  
-    http://getbootstrap.com  
-    [MIT License](https://opensource.org/licenses/MIT)</li>  
-<a name="twig"></a><li><strong>Twig / Twig</strong>  
+<a name="jqueryajaxretry"></a><li><strong>jquery-ajax-retry</strong><br>  
+    Copyright 2012 <a href="https://github.com/johnkpaul">John K. Paul</a><br/>  
+    <a href="https://github.com/johnkpaul/jquery-ajax-retry">https://github.com/johnkpaul/jquery-ajax-retry</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="assetic"></a><li><strong>Assetic</strong><br>  
+    Copyright 2012-2015 <a href="http://kriswallsmith.net">Kris Wallsmith</a><br/>  
+    <a href="https://github.com/kriswallsmith/assetic">https://github.com/kriswallsmith/assetic</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="phpoauthlib"></a><li><strong>PHPoAuthLib</strong><br>  
+    Copyright 2013 <a href="https://daviddesberg.com">David Desberg</a><br/>  
+    <a href="https://github.com/Lusitanian/PHPoAuthLib">https://github.com/Lusitanian/PHPoAuthLib</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>   
+<a name="mmp"></a><li><strong>MMP</strong><br>  
+    Copyright 2016 <a href="http://www.antonoff.info/">Maxim Antonov</a><br/>  
+    <a href="https://github.com/idler/MMP">https://github.com/idler/MMP</a><br/>  
+    <a href="https://www.gnu.org/licenses/gpl-3.0.txt">GPLv3</a></li>  
+<a name="bootstrapnotify"></a><li><strong>Bootstrap-notify</strong><br>  
+    Copyright 2015 <a href="http://www.remabledesigns.com">Robert McIntosh</a><br/>  
+    <a href="http://bootstrap-notify.remabledesigns.com/">http://bootstrap-notify.remabledesigns.com/</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="sphinxsearchphpapi"></a><li><strong>SphinxSearch PHP API</strong><br>  
+    Copyright 2012-2013 <a href="https://twitter.com/romainneutron">Romain Neutron</a><br/>
+    <a href="https://github.com/romainneutron/Sphinx-Search-API-PHP-Client">https://github.com/romainneutron/Sphinx-Search-API-PHP-Client</a><br/>  
+    <a href="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html">GPLv2</a></li>  
+<a name="xwax"></a><li><strong>xwax-1.5-osc</strong><br>  
+    Copyright 2012-2014 <a href="mark@pogo.org.uk">Mark Hills</a>, <a href="https://github.com/oligau">Olivier Gauthier</a>, <a href="https://github.com/othmar52">othmar52</a><br/> 
+    <a href="https://github.com/othmar52/xwax-1.5-osc">https://github.com/othmar52/xwax-1.5-osc</a><br/>  
+    <a href="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html">GPLv2</a></li>  
+<a name="cleanrename"></a><li><strong>clean-rename</strong><br>  
+    Copyright 2016 <a href="https://github.com/othmar52">othmar52</a><br/>  
+    <a href="https://github.com/othmar52/clean-rename">https://github.com/othmar52/clean-rename</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="reactphp"></a><li><strong>ReactPHP/Promise</strong><br>  
+    Copyright 2012-2016 <a href="http://sorgalla.com">Jan Sorgalla</a><br/>  
+    <a href="https://github.com/reactphp/promise">https://github.com/reactphp/promise</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="phpdiscogsapi"></a><li><strong>php-discogs-api</strong><br>  
+    Copyright 2010-2014 <a href="https://inflame.io">Richard van den Brand</a><br/>  
+    <a href="https://github.com/ricbra/php-discogs-api">https://github.com/ricbra/php-discogs-api</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li> 
+<a name="nprogress"></a><li><strong>nprogress</strong><br>  
+    Copyright 2013-2014 <a href="http://ricostacruz.com">Rico Sta. Cruz</a><br/>  
+    <a href="http://ricostacruz.com/nprogress">http://ricostacruz.com/nprogress</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="slim"></a><li><strong>Slim</strong><br>  
+    Copyright 2012 <a href="http://joshlockhart.com">Josh Lockhart</a>, <a href="http://akrabat.com">Rob Allen</a><br/> 
+    <a href="http://www.slimframework.com">http://www.slimframework.com</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="slimviews"></a><li><strong>Slim-Views</strong><br>  
+    Copyright 2013-2014 <a href="http://joshlockhart.com">Josh Lockhart</a>, <a href="http://silentworks.co.uk/">Andrew Smith</a><br/>  
+    <a href="https://github.com/slimphp/Slim-Views">https://github.com/slimphp/Slim-Views</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
+<a name="bootstrap"></a><li><strong>bootstrap</strong><br>  
+    Copyright 2011-2016 <a href="https://twitter.com/">Twitter, Inc.</a><br/>  
+    <a href="http://getbootstrap.com">http://getbootstrap.com</a><br/>  
+    <a href="https://opensource.org/licenses/MIT">MIT License</a></li>   
+<a name="twig"></a><li><strong>Twig / Twig</strong><br>  
     Copyright 2009-2016 Twig Team  
-    http://twig.sensiolabs.org/  
-    [BSD 3-clause](http://spdx.org/licenses/BSD-3-Clause)</li>  
-<a name="webfont"></a><li><strong>webfontkit/open-sans</strong>  
-    Copyright 2014 [Davidson Alencar](https://www.linkedin.com/in/davidsonalencar)  
-    https://github.com/webfontkit/open-sans  
-    [Apache License Version 2.0](http://www.apache.org/licenses/LICENSE-2.0)</li></ul>  
+    <a href="http://twig.sensiolabs.org/">http://twig.sensiolabs.org/</a><br/>  
+    <a href="http://spdx.org/licenses/BSD-3-Clause">BSD 3-clause</a></li>  
+<a name="webfont"></a><li><strong>webfontkit/open-sans</strong><br>  
+    Copyright 2014 <a href="https://www.linkedin.com/in/davidsonalencar">Davidson Alencar</a><br/> 
+    <a href=<https://github.com/webfontkit/open-sans">https://github.com/webfontkit/open-sans</a><br/>  
+    <a href="http://www.apache.org/licenses/LICENSE-2.0">Apache License Version 2.0</a></li></ul>  
 ***
 <p align="right"><a href="#top"><strong>Return To Top</strong></a></p>
