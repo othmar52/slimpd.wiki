@@ -66,7 +66,7 @@ SliMpd is __[AGPLv3](https://www.gnu.org/licenses/agpl.txt)__ licensed software,
     <a href="https://opensource.org/licenses/MIT">MIT License</a><br/>  
     <a href="http://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>  
 <a name="greensockjs"></a><li><strong>GreenSock-Js</strong><br>   
-    Copyright 2013-2014 <a href="http://www.greensock.com/gsap-js/">GreenSock-Js]</a><br/>  
+    Copyright 2013-2014 <a href="http://www.greensock.com/gsap-js/">GreenSock-Js</a><br/>  
     <a href="http://www.greensock.com/gsap-js/">http://www.greensock.com/gsap-js/</a><br/>  
     <a href="http://greensock.com/standard-license">Standard "No Charge" GreenSock License</a></li>
 <a name="jquery"></a><li><strong>JQuery 2.x</strong><br>  
