@@ -49,7 +49,7 @@ SliMpd is __[AGPLv3](https://www.gnu.org/licenses/agpl.txt)__ licensed software,
 <ul>
 <a name="puppet-mpd"></a><li><strong>puppet-mpd</strong><br>    
     Copyright 2014 <a href="http://www.adamjahn.com">Adam Jahn</a><br/>   
-    https://github.com/ajjahn/puppet-mpd <br/>    
+    <a href="https://github.com/ajjahn/puppet-mpd"></a>https://github.com/ajjahn/puppet-mpd<br/>    
     <a href="https://opensource.org/licenses/MIT">MIT License</a></li>  
 <a name="bookblock"></a><li><strong>BookBlock</strong>    
     Copyright 2016 [Codrops](http://www.codrops.com)    
