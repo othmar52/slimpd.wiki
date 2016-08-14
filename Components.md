@@ -45,7 +45,7 @@ Welcome to the slimpd wiki!
 
 ***
 
-SliMpd is __[AGPLv3](https://www.gnu.org/licenses/agpl.txt)__ licensed software, and it uses 3rd party components that are __MIT/Codrops/SIL OPEN FONT LICENSE/Creative Commons Attribution 3.0 Unported/Standard "No Charge" GreenSock License/GNU General Public License Version 2/GNU General Public License Version 3/BSD 3-Clause "New" or "Revised" License/Apache License Version 2.0__.   I have decided to keep this page cleaner and more readable, therefore only the name of the license is provided, with a link to the full text, and the name of the copyright holders with a link to their own website.
+SliMpd is __[AGPLv3](https://www.gnu.org/licenses/agpl.txt)__ licensed software, and it uses 3rd party components that are __[MIT](https://opensource.org/licenses/MIT)/[Codrops](http://tympanus.net/codrops/licensing/)/[SIL OPEN FONT LICENSE](http://scripts.sil.org/OFL)/[Creative Commons Attribution 3.0](http://creativecommons.org/licenses/by/3.0/)/[Standard "No Charge" GreenSock License](http://greensock.com/standard-license)/[GNU General Public License Version 2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)/[GNU General Public License Version 3](https://www.gnu.org/licenses/gpl-3.0.txt)/[BSD 3-Clause License](http://spdx.org/licenses/BSD-3-Clause)"/[Apache License Version 2.0](http://www.apache.org/licenses/LICENSE-2.0)__.   I have decided to keep this page clean and readable, therefore only the name of the license is provided, with a link to the full text, and the name of the copyright holders with a link to their own website.
 <ul>
 <a name="puppet-mpd"></a><li><strong>puppet-mpd</strong><br>    
     Copyright 2014 <a href="http://www.adamjahn.com">Adam Jahn</a><br/>   
