@@ -10,8 +10,8 @@ Welcome to the slimpd wiki!
 
 ***
 SliMpd is __[AGPLv3](https://www.gnu.org/licenses/agpl.txt)__ licensed software, and it uses 3rd party components that are __MIT/Codrops/SIL OPEN FONT LICENSE/Creative Commons Attribution 3.0 Unported/Standard "No Charge" GreenSock License/GNU General Public License Version 2/GNU General Public License Version 3/BSD 3-Clause "New" or "Revised" License/Apache License Version 2.0__.   I have decided to keep this page cleaner and more readable, therefore only the name of the license is provided, with a link to the full text, and the name of the copyright holders with a link to their own website.
-
-<a id="puppet-mpd"></a><strong>puppet-mpd</strong>   
+<ul>
+<a id="puppet-mpd"><li></a><strong>puppet-mpd</strong></li>  
     Copyright 2014 [Adam Jahn](http://www.adamjahn.com)  
     https://github.com/ajjahn/puppet-mpd  
     [MIT License](https://opensource.org/licenses/MIT)  
