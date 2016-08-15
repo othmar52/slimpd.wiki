@@ -14,7 +14,7 @@ Welcome to the slimpd wiki!
 * [Artist collaboration page](#artist-collaboration-page)
 * [Filebrowser subdirectories](#filebrowser-subdirectories)
 * [Filebrowser music files](#filebrowser-music-files)
-* [Filebrowser widely compatable](#filebrowser-widely-compatable)
+* [Filebrowser special characters](#filebrowser-widely-compatible)
 * [Track-widget modal-box](#track-widget-modal-box)
 * [Importer](#importer)
 * [Importer guessing tags](#importer-guessing-tags)
