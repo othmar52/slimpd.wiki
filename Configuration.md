@@ -87,8 +87,8 @@ Here is a list of all the settings and the options available as __"default"__ wi
 | **port** | String | <code>6600</code> | __Default__ port for MPD. |
 | **dbfile** | String | <code>'_/var/lib/mpd/database_'</code> | Enter the location of your MPD database file. |
 | | | |
-| **musicdir** | String | <code>'_/my/Music/directory/_'</code> | Insert the same path to your music directory as defined in your mpd.conf file _('/etc/mpd.conf')_, and add trailing slash! |
-| **alternative_musicdir** | String | <code>'_/my/other/Music/directory/_'</code> | __Disabled__ by default.  Insert the path to an additional or alternative music directory, and add trailing slash! |
+| **musicdir** | String | <code>'_/my/Music/directory/_'</code> | Insert the same path to your music directory as defined in your mpd.conf file _('/etc/mpd.conf')_.! |
+| **alternative_musicdir** | String | <code>'_/my/other/Music/directory/_'</code> | __Disabled__ by default.  Insert the path to an additional or alternative music directory. |
 
 ***
 
