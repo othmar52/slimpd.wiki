@@ -34,13 +34,13 @@ Welcome to the slimpd wiki!
 
 ###Configure sliMpd  
 <blockquote><sup>For help: [[Configuration]]</sup></blockquote>       
-* Copy <code>\*/slimpd/config/config_local.sample.ini</code> to <code>*/slimpd/config/config_local.ini</code>   
+* Copy <code>\*/slimpd/core/config/config_local.sample.ini</code> to <code>*/slimpd/core/config/config_local.ini</code>   
   and [[check values|Configuration]].  
 * Make sure that your web-server has write access to these directories:
 ```bsh
-  */slimpd/cache/
-  */slimpd/embedded/
-  */slimpd/peakfiles/
+  */slimpd/localdata/cache/
+  */slimpd/localdata/embedded/
+  */slimpd/localdata/peakfiles/
 ```   
 
 ###Import music library 
@@ -49,8 +49,8 @@ Welcome to the slimpd wiki!
     <code>$ php '*/slimpd/slimpd' hard-reset</code>
 
 ###Create [Sphinx](http://sphinxsearch.com/ "Sphinxsearch.com") database
-* Add Sphinx-configuration to: <code>/etc/sphinx/sphinx.conf</code> based on <code>\*/slimpd/config/sphinx.example.conf</code>.  
-    <sub>Under most circumstances you can copy <code>*/slimpd/config/sphinx.example.conf</code> to <code>/etc/sphinx/sphinx.conf.</code></sub>
+* Add Sphinx-configuration to: <code>/etc/sphinx/sphinx.conf</code> based on <code>\*/slimpd/core/config/sphinx.example.conf</code>.  
+    <sub>Under most circumstances you can copy <code>*/slimpd/core/config/sphinx.example.conf</code> to <code>/etc/sphinx/sphinx.conf.</code></sub>
 * Update the Sphinx-index.
   * The first time after setting up Sphinx you must run:  
 
@@ -58,7 +58,7 @@ Welcome to the slimpd wiki!
 
   * For all future Sphinx updates run: 
  
-    <code># */slimpd/scripts/sphinx-rotate.sh</code>    
+    <code># */slimpd/core/scripts/sphinx-rotate.sh</code>    
 
 ###Systemcheck
 * After completing setup, run <code>systemcheck</code>.  Either type in sliMpd's web-address and at <code>\*/index.php/\*</code>,change it to <code>\*/index.php/systemcheck</code>, or simply press the 'Gear Icon' on the sliMpd web-page. 
@@ -66,13 +66,13 @@ Welcome to the slimpd wiki!
   * __Filesystem:__ make certain it says 'Success' for every subheading. All 'Error' messages under this heading must be fixed!  
 
     * <sub><code>READ-PERMISSION TO ACCESS MPD'S MUSIC-DIRECTORY</code> - Your [MPD music-directory](https://github.com/othmar52/slimpd/wiki/Configuration/#mpd ""config_local.ini [mpd]") and its children must be _read_ accessible to your __webserver-user__.</sub>  
-    * <sub><code>WRITE-PERMISSION FOR CACHE-DIRECTORY</code> - Your __webserver-user__ must have _write_ permission to the <code>'/slimpd/cache/'</code> directory.</sub>  
-    * <sub><code>WRITE-PERMISSION FOR EMBEDDED-DIRECTORY</code> - Your __webserver-user__ must have _write_ permission to the <code>'/slimpd/embedded/'</code> directory.</sub>  
-    * <sub><code>WRITE-PERMISSION FOR PEAKFILES-DIRECTORY</code> - Your __webserver-user__ must have _write_ permission to the <code>'/slimpd/peakfiles/'</code> directory.</sub>  
+    * <sub><code>WRITE-PERMISSION FOR CACHE-DIRECTORY</code> - Your __webserver-user__ must have _write_ permission to the <code>'/slimpd/localdata/cache/'</code> directory.</sub>  
+    * <sub><code>WRITE-PERMISSION FOR EMBEDDED-DIRECTORY</code> - Your __webserver-user__ must have _write_ permission to the <code>'/slimpd/localdata/embedded/'</code> directory.</sub>  
+    * <sub><code>WRITE-PERMISSION FOR PEAKFILES-DIRECTORY</code> - Your __webserver-user__ must have _write_ permission to the <code>'/slimpd/localdata/peakfiles/'</code> directory.</sub>  
 
   * __Database:__ [MySQL](#configure-mysql "configure MySQL")-database, make certain it says 'Success' for every subheading. All 'Error' messages under this heading must be fixed!  
 
-    * <sub><code>CONNECTION</code> - You must be able to successfully connect to the MySQL-database created for sliMpd at <code>[http://localhost](http://127.0.0.1 "localhost|http://127.0.0.1")</code>, by having the correct _dbusername_, _dbpassword_, and _dbdatabase_ information added to your <code>['/slimpd/config/config_local.ini'](https://github.com/othmar52/slimpd/wiki/Configuration/#database "config_local.ini [database]").</code></sub>
+    * <sub><code>CONNECTION</code> - You must be able to successfully connect to the MySQL-database created for sliMpd at <code>[http://localhost](http://127.0.0.1 "localhost|http://127.0.0.1")</code>, by having the correct _dbusername_, _dbpassword_, and _dbdatabase_ information added to your <code>['/slimpd/core/config/config_local.ini'](https://github.com/othmar52/slimpd/wiki/Configuration/#database "config_local.ini [database]").</code></sub>
     * <sub><code>PERMISSIONS OF DATABASE-USER</code> - [MySQL](#configure-mysql "configure MySQL") [database](https://github.com/killhellokitty/slimpd/wiki/Configuration#database "config_local.ini database") _user_ has permission to create databases. </sub>
     * <sub><code>SCHEMA</code> - [MySQL](#configure-mysql "configure MySQL") database tables created correctly via running the <code>php '*/slimpd/[slimpd](https://github.com/othmar52/slimpd/blob/master/slimpd "creat database and import")' hard-reset</code> script.</sub>
     * <sub><code>DATABASE CONTENT</code> - Confirmation of [Mpd-database](https://github.com/killhellokitty/slimpd/wiki/Configuration#mpd "Mpd database") import into the [MySQL](#configure-mysql "configure MySQL") database.  Listing the number of imported Tracks, Albums, Artists, Genres, and Labels.</sub>  
