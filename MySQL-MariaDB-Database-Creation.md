@@ -17,16 +17,16 @@ Welcome to the slimpd wiki!
 
        <code>$ mysql -u _user_ -p</code>
 
-  * _User_ is the default admin user name that you created during initialization _(probably 'root')_, and the <code>'-p'</code> will ask you for your password after you hit 'enter'. After correctly entering the password you are in the [MySQL](https://dev.mysql.com/doc/refman/5.7/en/mysql-shell.html "MySQL shell user guide")/[MariaDB](https://mariadb.com/kb/en/mariadb/mariadb-vs-mysql-features/ "MariaDB vs. MySQL features") shell ('mysql>' or 'MariaDB>').  Next create your __sliMpd__ user,password, database, and select your hostname _(omit the **'** from the front and end of names):_  
-```php
+  * _User_ is the default admin user name that you created during initialization _(probably 'root')_, and the <code>'-p'</code> will ask you for your password after you hit 'enter'. After correctly entering the password you are in the [MySQL](https://dev.mysql.com/doc/refman/5.7/en/mysql-shell.html "MySQL shell user guide")/[MariaDB](https://mariadb.com/kb/en/mariadb/mariadb-vs-mysql-features/ "MariaDB vs. MySQL features") shell ('mysql>' or 'MariaDB>').  Next create your __sliMpd__ user, password, and database:
+```sql
       MariaDB> CREATE USER 'slimpduser'@'localhost' IDENTIFIED BY 'mypassword';
-      MariaDB> CREATE DATABASE 'slimpddb';
-      MariaDB> GRANT ALL PRIVILEGES ON 'slimpddb'.* TO 'slimpduser'@'localhost';
+      MariaDB> CREATE DATABASE `slimpddb`;
+      MariaDB> GRANT ALL PRIVILEGES ON `slimpddb`.* TO 'slimpduser'@'localhost';
       MariaDB> FLUSH PRIVILEGES;
       MariaDB> quit
 ```  
 * Create database tables and begin the import of your music from your [Mpd-database](https://github.com/killhellokitty/slimpd/wiki/Configuration#mpd):
 
-    <code>$ php '*/slimpd/slimpd' hard-reset</code>
+    <code>$ php ./slimpd hard-reset</code>
 ***
 <p align="right"><a href="#top"><strong>Return To Top</strong></a></p>
