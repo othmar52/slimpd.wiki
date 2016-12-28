@@ -22,10 +22,10 @@ Welcome to the slimpd wiki!
 
 <h3 id="overview-of-config_localini">Overview of config_local.ini</h3>
 
-The configuration files include all of the <code>.ini</code> files located within the <code>['/slimpd/core/config/'](https://github.com/othmar52/slimpd/tree/master/config "config directory")</code> directory.  Do not directly change any of the <code>.ini</code> files, except for the _gitignored_ <code>'/slimpd/core/config/config_local.ini'</code> that will be created. 
+The configuration files include all of the <code>.ini</code> files located within the <code>['/slimpd/core/config/'](https://github.com/othmar52/slimpd/tree/master/core/config "config directory")</code> directory.  Do not directly change any of the <code>.ini</code> files, except for the _gitignored_ <code>'/slimpd/core/config/config_local.ini'</code> that will be created. 
 
 The last config file to be loaded by sliMpd is <code>'/slimpd/core/config/config_local.ini'</code>.  This means the content of this file will override any __"default"__ configuration.  
- * For example, lets grab this piece of code from the <code>['/slimpd/core/config/artists.ini'](https://github.com/othmar52/slimpd/blob/master/config/artists.ini "artists.ini")</code> file:
+ * For example, lets grab this piece of code from the <code>['/slimpd/core/config/artists.ini'](https://github.com/othmar52/slimpd/blob/master/core/config/artists.ini "artists.ini")</code> file:
 ```php
 [artist-glue]
 1 = ","
@@ -39,12 +39,12 @@ The last config file to be loaded by sliMpd is <code>'/slimpd/core/config/config
 2 = "-"
 3 = "&amp;"
 ```
-As you can see, it is possible to add and, or override any of the other <code>.ini</code> files within the <code>['/slimpd/core/config/'](https://github.com/othmar52/slimpd/tree/master/config "config directory")</code> directory.  Even if the code is not present within the sample file <code>['/slimpd/core/config/config_local.sample.ini'](https://github.com/othmar52/slimpd/blob/master/config/config_local.sample.ini "sample config_local.ini")</code>.  However, the __"default"__ configuration should suffice for most situations.  The only nessasary changes will be made within the <code>'/slimpd/core/config/config_local.ini'</code> file itself.  
+As you can see, it is possible to add and, or override any of the other <code>.ini</code> files within the <code>['/slimpd/core/config/'](https://github.com/othmar52/slimpd/tree/master/core/config "config directory")</code> directory.  Even if the code is not present within the sample file <code>['/slimpd/core/config/config_local.sample.ini'](https://github.com/othmar52/slimpd/blob/master/core/config/config_local.sample.ini "sample config_local.ini")</code>.  However, the __"default"__ configuration should suffice for most situations.  The only nessasary changes will be made within the <code>'/slimpd/core/config/config_local.ini'</code> file itself.  
 
 ***
 
 <h3 id="to-begin-configuring-slimpd">To begin configuring sliMpd</h3>
-* Copy the <code>['/slimpd/core/config/config_local.sample.ini'](https://github.com/othmar52/slimpd/blob/master/config/config_local.sample.ini "sample config_local.ini")</code> to <code>'/slimpd/core/config/config_local.ini'</code>.
+* Copy the <code>['/slimpd/core/config/config_local.sample.ini'](https://github.com/othmar52/slimpd/blob/master/core/config/config_local.sample.ini "sample config_local.ini")</code> to <code>'/slimpd/core/config/config_local.ini'</code>.
 
 ***
 
@@ -110,9 +110,9 @@ The following are 4 seperate and combineable options for adding images to albums
 | -------- | :--: | :-----------: | ----------- |
 | **read_embedded** | Boolean | `1` | The import script extracts images which are embedded within the individual music file tags. <p><sub> __NOTE:__ activating this option slows the initial import process if your music files are embedded with images.</sub></p> |
 | **look_current_directory** | Boolean | `1` | Import all images from the album directory _(directly in '/music/artist/someAlbum')_. |
-| **look_cover_directory** | Boolean | `1` | Import images from 'artwork directories' within the artist album directory _(ie. '/music/artist/someAlbum/CoverArt')_.  See: <code>['/slimpd/core/config/config.ini'](https://github.com/othmar52/slimpd/blob/master/config/config.ini "common_artwork_dir_names")</code>.  <p><sub> __NOTE:__ if you add more <code>'common_artwork_dir_names'</code> to your <code>'/slimpd/core/config/config_local.ini'</code>, the names must be lowecase and in the form of a single word.</sub></p>  |
+| **look_cover_directory** | Boolean | `1` | Import images from 'artwork directories' within the artist album directory _(ie. '/music/artist/someAlbum/CoverArt')_.  See: <code>['/slimpd/core/config/config.ini'](https://github.com/othmar52/slimpd/blob/master/core/config/config.ini "common_artwork_dir_names")</code>.  <p><sub> __NOTE:__ if you add more <code>'common_artwork_dir_names'</code> to your <code>'/slimpd/core/config/config_local.ini'</code>, the names must be lowecase and in the form of a single word.</sub></p>  |
 | **look_parent_directory** | Boolean | `1` | Each album will have images from its parent directory added to it _(ie. '/music/PARENT/someAlbum')_.  <p><sub> __NOTE:__ this option is only applied if all other activated image importing options fail to find any images.</sub></p> | 
-| **look_silbling_directory** | Boolean | `1` | Imports images within sibling directories inside the same 'album directory' _(common in albums with multiple CD disk folders)_.  See: <code>['/slimpd/core/config/config.ini'](https://github.com/othmar52/slimpd/blob/master/config/config.ini "common_artwork_dir_names")</code>.  <p><sub> __NOTE:__ if you add more <code>'common_artwork_dir_names'</code> to your <code>'/slimpd/core/config/config_local.ini'</code>, the names must be lowecase and in the form of a single word.</sub></p> |
+| **look_silbling_directory** | Boolean | `1` | Imports images within sibling directories inside the same 'album directory' _(common in albums with multiple CD disk folders)_.  See: <code>['/slimpd/core/config/config.ini'](https://github.com/othmar52/slimpd/blob/master/core/config/config.ini "common_artwork_dir_names")</code>.  <p><sub> __NOTE:__ if you add more <code>'common_artwork_dir_names'</code> to your <code>'/slimpd/core/config/config_local.ini'</code>, the names must be lowecase and in the form of a single word.</sub></p> |
 
 ***
 
