@@ -2,7 +2,7 @@
 
 Welcome to the slimpd wiki!
 
-##DEPENDENCIES  
+## DEPENDENCIES  
 * [__MPD >=0.20.3__ music player daemon](https://github.com/othmar52/slimpd/wiki/Configuration/#mpd)  
 * [__MySQL/MariaDB__](#configure-mysql)  
 * __PHP >=5.6__  
@@ -15,25 +15,27 @@ Welcome to the slimpd wiki!
 
 <h3 id="supported-audio-formats">Supported audio formats</h3>  
 <blockquote><sup>MP3, M4A, MP4, AAC, FLAC, WMA, AC3, and, OGG</sup></blockquote>   
-* __Lame__ _(for displaying waveforms)_  
-    * <sub>_optional:_</sub>  
 
-      * __FAAD2__ _(for displaying waveforms for .m4a, .mp4, and, .aac)_  
-      * __Flac__ and __Metaflac__(usually included within the Flac package) _(for displaying waveforms for .flac)_  
-      * __Mplayer__ _(for displaying waveforms for .wma and .ac3)_  
-      * __Vorbis-Tools__ _(for displaying waveforms for .ogg)_  
+  * __Lame__ _(for displaying waveforms)_  
+  * <sub>_optional:_</sub>  
+    * __FAAD2__ _(for displaying waveforms for .m4a, .mp4, and, .aac)_  
+    * __Flac__ and __Metaflac__(usually included within the Flac package) _(for displaying waveforms for .flac)_  
+    * __Mplayer__ _(for displaying waveforms for .wma and .ac3)_  
+    * __Vorbis-Tools__ _(for displaying waveforms for .ogg)_  
 
 ***
-##SETUP
+## SETUP
 * Create a virtual-host which points to your filesystem
 
-<h3 id="configure-mysql">Configure MySQL</h3>   
-<blockquote><sup>For help: [[MYsQL/MariaDB database creation]]</sup></blockquote>     
+### Configure MySQL
+<blockquote><sup>For help: [[MYsQL/MariaDB database creation]]</sup></blockquote>
+
 * [MySQL](https://dev.mysql.com/doc/refman/5.5/en/data-directory-initialization.html "MySQL initialization") and [MariaDB](https://mariadb.com/kb/en/mariadb/mariadb-vs-mysql-compatibility/ "MariaDB vs. MySQL compatibility") are considered interchangeable although MariaDB is recomended.  
 * __Webserver-user__ must have _write_ permission to __[CREATE DATABASE](https://github.com/killhellokitty/slimpd/wiki/Configuration#database "config_local.ini [database]")__.  
 
-###Configure sliMpd  
-<blockquote><sup>For help: [[Configuration]]</sup></blockquote>       
+### Configure sliMpd
+<blockquote><sup>For help: [[Configuration]]</sup></blockquote>
+
 * Copy <code>\*/slimpd/core/config/config_local.sample.ini</code> to <code>*/slimpd/core/config/config_local.ini</code>   
   and [[check values|Configuration]].  
 * Make sure that your web-server has write access to these directories:
@@ -43,12 +45,12 @@ Welcome to the slimpd wiki!
   */slimpd/localdata/peakfiles/
 ```   
 
-###Import music library 
+### Import music library 
 * This will create your [MySQL database](https://github.com/killhellokitty/slimpd/wiki/Configuration#database "config_local.ini [database]") tables and begin the import of your music from your [Mpd-database](https://github.com/killhellokitty/slimpd/wiki/Configuration#mpd):
 
     <code>$ php '*/slimpd/slimpd' hard-reset</code>
 
-###Create [Sphinx](http://sphinxsearch.com/ "Sphinxsearch.com") database
+### Create [Sphinx](http://sphinxsearch.com/ "Sphinxsearch.com") database
 * Add Sphinx-configuration to: <code>/etc/sphinx/sphinx.conf</code> based on <code>\*/slimpd/core/config/sphinx.example.conf</code>.  
     <sub>Under most circumstances you can copy <code>*/slimpd/core/config/sphinx.example.conf</code> to <code>/etc/sphinx/sphinx.conf.</code></sub>
 * Update the Sphinx-index.
@@ -60,7 +62,7 @@ Welcome to the slimpd wiki!
  
     <code># */slimpd/core/scripts/sphinx-rotate.sh</code>    
 
-###Systemcheck
+### Systemcheck
 * After completing setup, run <code>systemcheck</code>.  Either type in sliMpd's web-address and at <code>\*/index.php/\*</code>,change it to <code>\*/index.php/systemcheck</code>, or simply press the 'Gear Icon' on the sliMpd web-page. 
 * Scroll down the page and check for 'Success' or 'Error' messages.  This is how to debug your installation.
   * __Filesystem:__ make certain it says 'Success' for every subheading. All 'Error' messages under this heading must be fixed!  
