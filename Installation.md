@@ -6,7 +6,7 @@ Welcome to the slimpd wiki!
 * [__MPD >=0.20.3__ music player daemon](https://github.com/othmar52/slimpd/wiki/Configuration/#mpd)  
 * [__MySQL/MariaDB__](#configure-mysql)  
 * __PHP >=5.6__  
-  * Modules `iconv`, `pdo_mysql`
+  * Modules `iconv`, `pdo_mysql`, `gd`
 * __Python2.X__  
 * __[Sphinx](http://sphinxsearch.com/ "Sphinxsearch.com")__ <sup>1</sup>&crarr;  
 * __Webserver__ _([Apache, Nginx, Lighttpd](https://help.dreamhost.com/hc/en-us/articles/215945987-Web-server-performance-comparison "Web server performance comparison"), ...)_  
@@ -31,7 +31,9 @@ Welcome to the slimpd wiki!
 ### Configure MySQL
 <blockquote><sup>For help: [[MYsQL/MariaDB database creation]]</sup></blockquote>
 
-* [MySQL](https://dev.mysql.com/doc/refman/5.5/en/data-directory-initialization.html "MySQL initialization") and [MariaDB](https://mariadb.com/kb/en/mariadb/mariadb-vs-mysql-compatibility/ "MariaDB vs. MySQL compatibility") are considered interchangeable although MariaDB is recomended.  
+* [MySQL](https://dev.mysql.com/doc/refman/5.5/en/data-directory-initialization.html "MySQL initialization") and [MariaDB](https://mariadb.com/kb/en/mariadb/mariadb-vs-mysql-compatibility/ "MariaDB vs. MySQL compatibility") 
+are considered interchangeable although MariaDB is recomended.  
+  * config changes `[mysqld] max_allowed_packet = 4M`
 * __Webserver-user__ must have _write_ permission to __[CREATE DATABASE](https://github.com/killhellokitty/slimpd/wiki/Configuration#database "config_local.ini [database]")__.  
 
 ### Configure sliMpd
