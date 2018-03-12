@@ -6,6 +6,7 @@ Welcome to the slimpd wiki!
 * [__MPD >=0.20.3__ music player daemon](https://github.com/othmar52/slimpd/wiki/Configuration/#mpd)  
 * [__MySQL/MariaDB__](#configure-mysql)  
 * __PHP >=5.6__  
+  * Modules `iconv`, `pdo_mysql`
 * __Python2.X__  
 * __[Sphinx](http://sphinxsearch.com/ "Sphinxsearch.com")__ <sup>1</sup>&crarr;  
 * __Webserver__ _([Apache, Nginx, Lighttpd](https://help.dreamhost.com/hc/en-us/articles/215945987-Web-server-performance-comparison "Web server performance comparison"), ...)_  
